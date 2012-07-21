@@ -1,0 +1,165 @@
+Redo a commit before it has been pushed.
+
+`git reset --soft HEAD^1`
+
+---
+
+Revert a failed merge.
+
+`git revert -m 1 20dd0816a6`
+
+---
+
+Stash current changes, delete last 3 commits, and then commit current changes.
+
+```
+git stash
+git reset --hard HEAD~3
+git stash pop
+```
+
+---
+
+Add [only empty files](http://stackoverflow.com/questions/1402776/how-do-i-commit-all-deleted-files-in-git) to a commit:
+
+`git ls-files --deleted | xargs git rm`
+
+
+---
+
+Create empty branch java:
+
+`git symbolic-ref HEAD refs/heads/java`
+
+---
+
+Squash commits in a pull request.
+
+```
+# Squash the 3 most recent commits.
+# Change 'pick, pick, pick' to 'pick, s, s'
+# or use f to discard the commit message
+# Ctrl + \ in nano will open search and replace (pick -> s)
+git rebase -i HEAD~3
+git push --force
+```
+
+http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html
+
+---
+
+Save current changes, pull from upstream, restore changes, and clear the stash.
+
+```
+git stash save
+git pull
+git stash pop
+git stash clear
+```
+
+---
+
+[How to revert](http://stackoverflow.com/questions/5970889/why-does-git-revert-complain-about-a-missing-m-option) a failing pull request:
+
+`git revert --no-edit -m 1 HEAD`
+
+---
+
+Updating submodules.
+
+> git submodule update --init
+
+---
+
+
+Amending.
+
+`git commit --amend -m "New msg."`
+
+Override branches for clean history in pull requests. Example overrides try1 with try2. Push using git push -f origin try1.
+
+```
+# git branch => on try2
+git branch -f try1
+```
+
+---
+
+Rebase to update an upstream branch on a local fork.
+
+```
+git remote add upstream git://github.com/github/gollum.git
+git fetch upstream
+git rebase upstream/master
+```
+
+---
+
+Commands and descriptions based on [Quicksilver's workflow](http://qsapp.com/wiki/Github).
+
+0. Fork `https://github.com/github/gollum` by clicking the Fork button.
+
+0. Clone your fork.<br>
+`git clone git@github.com:bootstraponline/gollum.git`<br>
+`cd gollum`
+
+0. Add upstream.<br>
+`git remote add upstream git@github.com:github/gollum.git`
+
+0. Rebase master branch to upstream as upstream changes.<br>
+`git pull --rebase upstream master`
+
+0. Create new branches from master for each work item.<br>
+`git checkout -b workBranch master`
+
+0. Commit work to the branch.<br>
+`git add .`<br>
+`git commit -am "Add feature."`
+
+0. Rebase branches to master.<br>
+`git checkout workBranch`<br>
+`git rebase master`
+
+0. Push branch to github.<br>
+`git push origin workBranch`<br>
+Or `git push` if the branch is already checked out. Note that git push will push **all** branches, including master.
+
+0. Submit pull requests from branches and delete when no longer needed.<br>Note that GitHub will not allow deleting master branch if it's [set as default](http://matthew-brett.github.com/pydagogue/gh_delete_master.html).<br>
+`git push origin :workBranch`<br>
+`git branch -D workBranch`
+
+[Useful commands](http://help.github.com/remotes/):<br>
+`git reset --hard`<br>
+`git push --force`<br>
+`git branch`
+
+From git's [documentation](http://schacon.github.com/git/git-push.html):
+> In other words, "git push --force" is a method reserved for a case where you do mean to lose history.
+
+Create a new branch based on upstream.
+
+```
+git remote add upstream https://github.com/github/gollum.git
+git fetch upstream
+git checkout -b newBranch upstream/master
+```
+
+* http://stackoverflow.com/questions/1683531/how-to-import-existing-git-repository-into-another
+
+`git clean -dn`
+
+Force clean:
+
+`git clean -df`
+
+* http://stackoverflow.com/questions/673407/how-do-i-clear-my-local-working-directory-in-git
+
+## Alt log view
+
+> git config --global color.ui "auto"
+>
+> git config --global alias.lg "log --graph --decorate --oneline"
+
+Command from [sant0sk1](https://news.ycombinator.com/item?id=4130494)
+
+`git lg`
