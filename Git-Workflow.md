@@ -1,3 +1,12 @@
+Fix [confused git pull](http://stackoverflow.com/a/659804).
+
+```
+git config branch.master.remote origin; \
+git config branch.master.merge refs/heads/master;
+```
+
+---
+
 [Gedit + Ubuntu + Git](http://eddieringle.com/how-to-properly-configure-git-to-use-gedit-as-its-default-editor/)
 > git config --global core.editor "gedit -w -s"
 
