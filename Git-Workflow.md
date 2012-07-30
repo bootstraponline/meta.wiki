@@ -1,3 +1,8 @@
+[Gedit + Ubuntu + Git](http://eddieringle.com/how-to-properly-configure-git-to-use-gedit-as-its-default-editor/)
+> git config --global core.editor "gedit -w -s"
+
+---
+
 Redo a commit before it has been pushed.
 
 `git reset --soft HEAD^1`
