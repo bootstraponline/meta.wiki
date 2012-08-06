@@ -1,3 +1,14 @@
+[Lightweight tagging](http://git-scm.com/book/en/Git-Basics-Tagging)
+
+List all tags, create a lightweight tag, show a tag, then push to origin.
+
+    git tag
+    git tag v1.0
+    git show v1.0
+    git push origin v1.0
+
+---
+
 Fix [confused git pull](http://stackoverflow.com/a/659804).
 
 ```
