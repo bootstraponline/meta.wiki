@@ -1,3 +1,9 @@
+[Git pull and auto rebase](http://stackoverflow.com/questions/8509396/git-pull-results-in-extraneous-merge-branch-messages-in-commit-log)
+
+> git config --global branch.autosetuprebase always
+
+---
+
 [Lightweight tagging](http://git-scm.com/book/en/Git-Basics-Tagging)
 
 List all tags, create a lightweight tag, show a tag, then push to origin.
