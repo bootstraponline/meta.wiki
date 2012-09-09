@@ -1,3 +1,13 @@
+Cherry pick one commit from a pull request.
+
+```
+git remote add pr git://github.com/npisenti/gollum.git
+git fetch pr
+git cherry-pick ba8dd5e4bca08efa7b73987a266f74a12ca3fe5c
+```
+
+---
+
 [Git pull and auto rebase](http://stackoverflow.com/questions/8509396/git-pull-results-in-extraneous-merge-branch-messages-in-commit-log)
 
 > git config --global branch.autosetuprebase always
