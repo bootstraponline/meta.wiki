@@ -1,0 +1,20 @@
+[1mdiff --git a/temp.md b/temp.md[m
+[1mindex a92f612..2ec234b 100644[m
+[1m--- a/temp.md[m
+[1m+++ b/temp.md[m
+[36m@@ -1,15 +1,15 @@[m
+1) test_code_blocks[m
+
+<p>a</p>\n\n<div [31mclass=\"highlight\"><pre><span[m[32mclass=\"highlight\">\n<pre><span[m class=\"n\">x</span> <span class=\"o\">=</span> <span [31mclass=\"mi\">1</span>\n</pre></div>\n\n<p>b</p>[m[32mclass=\"mi\">1</span>\n</pre>\n</div>\n\n\n<p>b</p>[m
+
+2) test_code_blocks_with_carriage_returns[m
+
+<p>a</p>\n\n<div [31mclass=\"highlight\"><pre><span[m[32mclass=\"highlight\">\n<pre><span[m class=\"n\">x</span> <span class=\"o\">=</span> <span [31mclass=\"mi\">1</span>\n</pre></div>\n\n<p>b</p>[m[32mclass=\"mi\">1</span>\n</pre>\n</div>\n\n\n<p>b</p>[m
+
+3) test_code_blocks_with_multibyte_caracters_indent[m
+
+<p>a</p>\n\n<div [31mclass=\"highlight\"><pre><span[m[32mclass=\"highlight\">\n<pre><span[m class=\"n\">s</span> <span class=\"o\">=</span> <span [31mclass=\"s1\">'\343\202\204\343\201\217\343\201\227\343\201\276\343\202\213\343\201\210\343\201\244\343\201\223'</span>\n</pre></div>\n\n<p>b</p>[m[32mclass=\"s1\">'\343\202\204\343\201\217\343\201\227\343\201\276\343\202\213\343\201\210\343\201\244\343\201\223'</span>\n</pre>\n</div>\n\n\n<p>b</p>[m
+
+4) test_regexp_gsub__backref___383_[m
+
+<pre><code>      <div [31mclass=\"highlight\"><pre><span[m[32mclass=\"highlight\">\n<pre><span[m class=\"n\">rot13</span><span class=\"p\">=</span><span class=\"s\">'tr '</span><span class=\"o\">\\</span><span class=\"s\">''</span><span class=\"n\">A</span><span class=\"o\">-</span><span class=\"n\">Za</span><span class=\"o\">-</span><span class=\"n\">z</span><span class=\"o\">'\\</span><span class=\"s\">''</span> <span class=\"s\">'\\''N-ZA-Mn-za-m'</span><span class=\"o\">\\</span><span [31mclass=\"s\">'</span>\n</pre></div>\n</code></pre>[m[32mclass=\"s\">'</span>\n</pre>\n</div>\n\n</code></pre>[m
