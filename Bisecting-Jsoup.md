@@ -50,8 +50,10 @@ bisect run success
 Let's find out which tag includes this commit.
 
 ```
-git describe --contains 8749726a79c22451b1f01b14fb2137f734e926b4
-jsoup-1.6.2~76
+$ git tag --contains 8749726a79c22451b1f01b14fb2137f734e926b4
+jsoup-1.6.2
+jsoup-1.6.3
+jsoup-1.7.1
 ```
 
 JSoupTest.java
