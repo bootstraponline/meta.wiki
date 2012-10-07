@@ -140,7 +140,7 @@ then
 fi
 
 # rename jar
-# force more to overwrite
+# force move to overwrite
 mv -f ./target/jsoup*.jar ./target/jsoup.jar
 
 # run test
