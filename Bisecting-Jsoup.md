@@ -71,6 +71,16 @@ jsoup-1.6.2~76
 $ git show jsoup-1.6.2~76
 ```
 
+Has the commit been cherry picked? If not then there'll be no output for the following cmd.
+
+```
+$ git cherry -v 8749726a79c22451b1f01b14fb2137f734e926b4
++ a28fb8eae225ac16279a6086420f310145bf6100 Added test to verify that solidus as end of unquoted attribute in tag is handled as part of attribute, and not a self-closing tag, which was the old behaviour of jsoup.
+...
+```
+
+The commit is in 1.6.0 even though `git contains --tags` doesn't say so.
+
 JSoupTest.java
 ```
 import java.io.IOException;
