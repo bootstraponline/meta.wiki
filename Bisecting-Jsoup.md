@@ -79,7 +79,32 @@ $ git cherry -v 8749726a79c22451b1f01b14fb2137f734e926b4
 ...
 ```
 
-The commit is in 1.6.0 even though `git contains --tags` doesn't say so.
+The commit is in 1.6.0 even though `git contains --tags` doesn't say so. Now that we know it has been cherry picked, let's look for that second commit.
+
+```
+$ git log --grep="Reimplementation of parser and tokeniser" --all
+commit 8749726a79c22451b1f01b14fb2137f734e926b4
+Author: Jonathan Hedley <jonathan@hedley.net>
+Date:   Tue May 10 22:13:23 2011 +1000
+
+    Reimplementation of parser and tokeniser, to make jsoup a HTML5 conformat parser, against the
+    http://whatwg.org/html spec.
+
+commit 45a3cc68a2d44b9be2cfac65d075f399060cf65b
+Author: Jonathan Hedley <jonathan@hedley.net>
+Date:   Tue May 10 22:13:23 2011 +1000
+
+    Reimplementation of parser and tokeniser, to make jsoup a HTML5 conformat parser, against the
+    http://whatwg.org/html spec.
+```
+
+Finally, we have our answer that the commit is indeed present in 1.6.0.
+
+```
+git tag --contains 45a3cc68a2d44b9be2cfac65d075f399060cf65b
+jsoup-1.6.0
+jsoup-1.6.1
+```
 
 JSoupTest.java
 ```
