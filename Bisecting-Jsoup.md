@@ -107,6 +107,7 @@ jsoup-1.6.1
 ```
 
 TODO: How to find 45a3cc68a2d44b9be2cfac65d075f399060cf65b from 8749726a79c22451b1f01b14fb2137f734e926b4 without using grep?
+- [Looks like it's not possible by default.](http://stackoverflow.com/questions/2922652/git-is-there-a-way-to-figure-out-where-a-commit-was-cherry-picked-from)
 
 JSoupTest.java
 ```
