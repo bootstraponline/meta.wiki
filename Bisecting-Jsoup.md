@@ -106,8 +106,7 @@ jsoup-1.6.0
 jsoup-1.6.1
 ```
 
-You can't find 45a3cc68a2d44b9be2cfac65d075f399060cf65b from 8749726a79c22451b1f01b14fb2137f734e926b4 without using grep. A great reason to [avoid cherry-pick](http://dan.bravender.us/2011/10/20/Why_cherry-picking_should_not_be_part_of_a_normal_git_workflow.html).
-- [Looks like it's not possible by default.](http://stackoverflow.com/questions/2922652/git-is-there-a-way-to-figure-out-where-a-commit-was-cherry-picked-from)
+You can't find 45a3cc68a2d44b9be2cfac65d075f399060cf65b from 8749726a79c22451b1f01b14fb2137f734e926b4 without using grep. A great reason to [avoid cherry-pick](http://dan.bravender.us/2011/10/20/Why_cherry-picking_should_not_be_part_of_a_normal_git_workflow.html), read more on [stackoverflow](http://stackoverflow.com/questions/2922652/git-is-there-a-way-to-figure-out-where-a-commit-was-cherry-picked-from)
 
 JSoupTest.java
 ```
