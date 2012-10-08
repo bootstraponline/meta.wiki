@@ -56,6 +56,21 @@ jsoup-1.6.3
 jsoup-1.7.1
 ```
 
+On the master branch.
+
+```
+$ git branch --contains 8749726a79c22451b1f01b14fb2137f734e926b4
+master
+```
+
+The commit can be referenced based on the 1.6.2 tag location. 76 commits behind.
+
+```
+$ git describe --contains 8749726a79c22451b1f01b14fb2137f734e926b4
+jsoup-1.6.2~76
+$ git show jsoup-1.6.2~76
+```
+
 JSoupTest.java
 ```
 import java.io.IOException;
