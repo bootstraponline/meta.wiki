@@ -1,3 +1,9 @@
+Stop ruby.
+
+`killall -v ruby -s SIGKILL`
+
+---
+
 Cherry pick one commit from a pull request.
 
 ```
