@@ -1,0 +1,12 @@
+Pry is awesome.
+
+> gem install pry rb-readline
+
+```ruby
+require 'pry'
+
+# will breakpoint here
+binding.pry
+```
+
+- stackoverflow.com/questions/7180959/how-to-use-pry-with-sinatra
