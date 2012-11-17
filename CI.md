@@ -35,7 +35,7 @@
 
 - **Notes**
  - Fedora operating system
-    - Updating from Fedora 13 to 17 on 2012/11/20
+      - Updating from Fedora 13 to 17 on 2012/11/20
  - Runs Sonatype Nexus Maven Repository mirror and will not always be up to date on Maven artifacts causing build failures.
 
 **CloudBees Links**
