@@ -1,3 +1,10 @@
+Text width in vim (wraps on space) `~/.vimrc`
+
+    tw=80
+    formatoptions=tcq
+
+---
+
 Stop ruby.
 
 `killall -v ruby -s SIGKILL`
