@@ -1,7 +1,7 @@
 Text width in vim (wraps on space) `~/.vimrc`
 
-    tw=80
-    formatoptions=tcq
+    :set tw=80
+    :set formatoptions=tcq
 
 ---
 
