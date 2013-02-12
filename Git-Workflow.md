@@ -1,3 +1,7 @@
+`git branch --set-upstream master origin/master`
+
+---
+
 Text width in vim (wraps on space) `~/.vimrc`
 
     :set tw=80
