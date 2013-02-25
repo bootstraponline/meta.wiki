@@ -1,3 +1,15 @@
+[Update date from StackOverflow](http://stackoverflow.com/a/9701130)
+
+    GIT_COMMITTER_DATE="`date`" git commit --amend --date "`date`"
+
+--
+
+Don't push to all branches by default.
+
+`git config --global push.default simple`
+
+---
+
 `git branch --set-upstream master origin/master`
 
 ---
