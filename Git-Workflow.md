@@ -1,3 +1,15 @@
+Delete a bunch of remote branches.
+
+`$ git branch --remote`
+
+```ruby
+b = %(origin/branch1
+origin/branch2
+)
+b.each_line { |l| puts 'git push origin :' + l.strip.chomp + ";\\ \n" }
+```
+--
+
 [Update date from StackOverflow](http://stackoverflow.com/a/9701130)
 
     GIT_COMMITTER_DATE="`date`" git commit --amend --date "`date`"
