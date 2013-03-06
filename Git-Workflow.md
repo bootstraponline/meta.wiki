@@ -1,3 +1,14 @@
+Rename patch-1 branch for pull request.
+
+```bash
+git fetch origin patch-1
+git checkout patch-1
+git branch -m patch-1 reset_android
+git push origin reset_android
+```
+
+--
+
 Delete a bunch of remote branches.
 
 `$ git branch --remote`
