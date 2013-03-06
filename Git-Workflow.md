@@ -1,10 +1,11 @@
-Rename patch-1 branch for pull request.
+Rename patch-1 branch for pull request and delete the old branch.
 
 ```bash
 git fetch origin patch-1
 git checkout patch-1
 git branch -m patch-1 reset_android
 git push origin reset_android
+git push origin :patch-1
 ```
 
 --
