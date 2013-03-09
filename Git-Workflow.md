@@ -1,3 +1,9 @@
+Push local master to remote clean branch.
+
+`git push origin master:clean`
+
+--
+
 Rename patch-1 branch for pull request and delete the old branch.
 
 ```bash
