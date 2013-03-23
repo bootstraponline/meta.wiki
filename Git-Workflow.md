@@ -1,3 +1,9 @@
+Disable blinking cursor in VIM.
+
+`:set guicursor+=n-v-c:blinkon0`
+
+--
+
 Push local master to remote clean branch.
 
 `git push origin master:clean`
