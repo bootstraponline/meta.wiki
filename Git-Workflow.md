@@ -1,6 +1,6 @@
-Disable blinking cursor in VIM.
+Disable blinking cursor in MacVIM.
 
-`:set guicursor+=n-v-c:blinkon0`
+`:set gcr=a:blinkon0`
 
 --
 
