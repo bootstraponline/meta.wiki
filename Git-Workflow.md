@@ -1,7 +1,5 @@
-```
-$ git --version
-git version 1.8.1.4
-```
+    $ git --version
+    git version 1.8.1.4
 
 --
 
