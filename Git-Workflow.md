@@ -1,3 +1,10 @@
+```
+$ git --version
+git version 1.8.1.4
+```
+
+--
+
 Disable blinking cursor in MacVIM.
 
 `:set gcr=a:blinkon0`
