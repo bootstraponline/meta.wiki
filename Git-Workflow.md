@@ -269,3 +269,10 @@ Force clean:
 Command from [sant0sk1](https://news.ycombinator.com/item?id=4130494)
 
 `git lg`
+
+Set name and email.
+
+```bash
+git config --global user.email "spam@email
+git config --global user.name "my name"
+```
