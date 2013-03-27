@@ -74,6 +74,8 @@ Cherry pick one commit from a pull request.
 git remote add pr git://github.com/npisenti/gollum.git
 git fetch pr
 git cherry-pick ba8dd5e4bca08efa7b73987a266f74a12ca3fe5c
+# we could also checkout pr
+git checkout pr/master
 ```
 
 ---
