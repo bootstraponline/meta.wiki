@@ -1,3 +1,13 @@
+Install 1.8.7-p371
+
+`CC=/usr/bin/gcc-4.2 rvm install 1.8.7  --without-tcl --without-tk`
+
+Use.
+
+`rvm use 1.8.7`
+
+--
+
 Use `i686-apple-darwin11-gcc-4.2.1 ` not `i686-apple-darwin11-llvm-gcc-4.2`
 
 ```bash
