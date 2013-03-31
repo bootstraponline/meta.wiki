@@ -1,3 +1,13 @@
+Reset local branch with remote.
+
+```
+git remote add b git@github.com:bootstraponline/appium.git
+git fetch b
+git reset --hard b/reconnect
+```
+
+--
+
     $ git --version
     git version 1.8.1.4
 
