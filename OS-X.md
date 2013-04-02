@@ -19,3 +19,9 @@ Ruby 2.0p0 currently [has problems.](http://blog.phusion.nl/2013/02/27/phusion-p
 Mark library as not hidden.
 
 `chflags nohidden ~/Library`
+
+--
+
+Show `.` folders.
+
+`defaults write com.apple.Finder AppleShowAllFiles YES`
