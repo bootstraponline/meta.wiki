@@ -25,3 +25,5 @@ Mark library as not hidden.
 Show `.` folders.
 
 `defaults write com.apple.Finder AppleShowAllFiles YES`
+
+Hold alt, mouse down on Finder, then click `Relaunch`
