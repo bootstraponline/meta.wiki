@@ -1,3 +1,9 @@
+Fix deleted file not staged.
+
+`git add -u`
+
+--
+
 Reset local branch with remote.
 
 ```
