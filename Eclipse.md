@@ -1,0 +1,2 @@
+- [Set color of occurrences](http://stackoverflow.com/questions/2231191/how-to-change-highlighted-occurrences-color-in-eclipses-sidebar) so they're not invisible.
+    - `Preferences...` `Annotations` `Occurrences `
