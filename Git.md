@@ -1,3 +1,14 @@
+Rename tag `v0.0.9` to `v0.0.09`.
+
+```bash
+git tag v0.0.09 v0.0.9
+git tag -d v0.0.9
+git push origin v0.0.09
+git push origin :v0.0.9
+```
+
+--
+
 Fix deleted file not staged.
 
 `git add -u`
