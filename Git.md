@@ -1,3 +1,11 @@
+Reset author.
+
+```bash
+git commit --amend --reset-author
+```
+
+--
+
 Rename tag `v0.0.9` to `v0.0.09`.
 
 ```bash
