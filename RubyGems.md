@@ -1,0 +1,2 @@
+- `gem update` Update all gems.
+- `gem cleanup` Remove old gems.
