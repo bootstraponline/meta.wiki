@@ -1,10 +1,10 @@
 Install 1.8.7-p371
 
-`CC=/usr/bin/gcc-4.2 rvm install 1.8.7  --without-tcl --without-tk`
+`CC=/usr/bin/gcc-4.2 rvm install 1.9.3  --without-tcl --without-tk`
 
 Use.
 
-`rvm use 1.8.7`
+`rvm use --default 1.9.3`
 
 --
 
