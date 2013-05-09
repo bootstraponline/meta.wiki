@@ -8,6 +8,8 @@ Use.
 
 --
 
+`$ gcc --version`
+
 Use `i686-apple-darwin11-gcc-4.2.1 ` not `i686-apple-darwin11-llvm-gcc-4.2`
 
 ```bash
