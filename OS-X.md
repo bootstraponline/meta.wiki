@@ -1,4 +1,4 @@
-Install 1.8.7-p371
+Install the latest 1.9.3 patch release.
 
 `CC=/usr/bin/gcc-4.2 rvm install 1.9.3  --without-tcl --without-tk`
 
