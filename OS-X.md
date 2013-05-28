@@ -29,3 +29,13 @@ Show `.` folders.
 `defaults write com.apple.Finder AppleShowAllFiles YES`
 
 Hold alt, mouse down on Finder, then click `Relaunch`
+
+--
+
+[Fix utf support in pry](http://stackoverflow.com/a/7020698)
+
+```bash
+brew install readline
+export ARCHFLAGS="-arch x86_64"
+rvm install 1.9.3 -C --with-readline-dir=/usr/local/Cellar/readline/6.2.4/
+```
