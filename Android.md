@@ -1,3 +1,4 @@
 - `adb shell pm list packages -3 selendroid`
 - `adb shell am instrument -e main_activity`
 - `adb shell am force-stop my.pkg`
+- `adb shell pm list instrumentation`
