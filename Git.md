@@ -1,3 +1,11 @@
+Rebase current branch onto upstream's master.
+
+```bash
+git pull --rebase up
+```
+
+--
+
 Update submodules.
 
 ```bash
