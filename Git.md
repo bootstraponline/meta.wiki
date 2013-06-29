@@ -1,7 +1,7 @@
-Rebase current branch onto upstream's master.
+Rebase upstream master onto local master.
 
 ```bash
-git pull --rebase up
+git pull --rebase up master
 ```
 
 --
