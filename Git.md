@@ -24,10 +24,16 @@ git submodule foreach git pull origin master
 
 --
 
-Reset author.
+Reset author to yourself.
 
 ```bash
 git commit --amend --reset-author
+```
+
+Reset author to someone else.
+
+```bash
+git commit --amend --author "username <example@example.com>"
 ```
 
 --
