@@ -1,3 +1,13 @@
+Checkout individual file one commit behind.
+
+`git checkout HEAD^1 android/adb.js`
+
+Two commits behind.
+
+`git checkout HEAD~2 android/adb.js`
+
+--
+
 Rebase upstream master onto local master.
 
 ```bash
