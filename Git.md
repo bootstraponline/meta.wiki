@@ -1,3 +1,15 @@
+Ignore [changes in a submodule](http://stackoverflow.com/questions/3240881/git-can-i-suppress-listing-of-modified-content-dirty-submodule-entries-in-sta). Add `ignore = all`
+
+```bash
+# open .gitmodules
+[submodule "my_module"]
+  path = my_module
+  url = git@github.com:example/my_module.git
+  ignore = all
+```
+
+--
+
 Checkout individual file one commit behind.
 
 `git checkout HEAD^1 android/adb.js`
