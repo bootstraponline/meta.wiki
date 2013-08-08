@@ -192,7 +192,7 @@ git config branch.master.merge refs/heads/master;
 
 Redo a commit before it has been pushed.
 
-`git reset --soft HEAD^1`
+`git reset --soft HEAD^`
 
 ---
 
