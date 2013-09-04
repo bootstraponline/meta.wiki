@@ -1,3 +1,13 @@
+Unstage and delete files.
+
+```bash
+git revert /path/to/file*
+git checkout -- .
+```
+
+--
+
+
 Ignore [changes in a submodule](http://stackoverflow.com/questions/3240881/git-can-i-suppress-listing-of-modified-content-dirty-submodule-entries-in-sta). Add `ignore = all`
 
 ```bash
