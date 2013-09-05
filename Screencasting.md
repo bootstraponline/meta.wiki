@@ -1,0 +1,1 @@
+- Remove audio `ffmpeg -i ./screencast.mov -vcodec copy -an screencast2.mov`
