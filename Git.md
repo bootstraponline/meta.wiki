@@ -1,3 +1,11 @@
+Replace 'pick' with 'f' in vim
+
+```bash
+:%s/pick /f /g
+```
+
+--
+
 Unstage and delete files.
 
 ```bash
