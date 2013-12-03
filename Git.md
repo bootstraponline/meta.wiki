@@ -380,3 +380,9 @@ Set name and email.
 git config --global user.email "spam@email"
 git config --global user.name "my name"
 ```
+
+--
+
+Use Sublime Text as the default git editor.
+
+- `git config --global core.editor "/Applications/Sublime\ Text.app/Contents/SharedSupport/bin/subl -n -w"`
