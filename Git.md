@@ -1,7 +1,7 @@
 Remove commit id from history without interaction.
 
 ```bash
-git rebase --onto e40765c96dea8a47a65c220e6a10be59c926cffe^ e40765c96dea8a47a65c220e6a10be59c926cffe
+git rebase --onto commit_sha1^ commit_sha1
 ```
 
 --
