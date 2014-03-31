@@ -1,3 +1,11 @@
+[Auto squash](http://stackoverflow.com/questions/5189560/how-can-i-squash-my-last-x-commits-together-using-git/5190323#5190323).
+
+```bash
+git reset --soft head~2; git commit -am "auto squashed"
+```
+
+--
+
 Remove commit id from history without interaction.
 
 ```bash
