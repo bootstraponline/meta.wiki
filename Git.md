@@ -1,3 +1,9 @@
+Change file name only.
+
+`git mv -f README.md readme.md`
+
+--
+
 [Auto squash](http://stackoverflow.com/questions/5189560/how-can-i-squash-my-last-x-commits-together-using-git/5190323#5190323).
 
 ```bash
