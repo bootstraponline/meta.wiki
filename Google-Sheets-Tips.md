@@ -1,5 +1,11 @@
 List if the website is included.
 
-- `=IF( ISNUMBER(FIND("example.com", A)), "Yes", "No")`
+- `=ARRAYFORMULA(IF( ISNUMBER(FIND("example.com", A2:A)), "Yes", "No"))`
 
-Now `Filter Views` can be used on that boolean column to only display rows that match. ARRAYFORMULA can be used to [fill down](http://stackoverflow.com/questions/19039665/make-google-spreadsheet-formula-repeat-infinitely).
+Now [Filter Views](https://support.google.com/drive/answer/3540681?hl=en) can be used on that boolean column to only display rows that match.
+
+  A | B
+ --:|:--
+ URL          | Internal Domain?
+ example.com  | =ARRAYFORMULA(IF( ISNUMBER(FIND("example.com", A2:A)), "Yes", "No"))
+ otherwebsite |
