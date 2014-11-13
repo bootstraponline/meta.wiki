@@ -36,7 +36,7 @@ Press volume down, select Recovery mode, then press power. ClockworkMod Recovery
 
 # install sudo access
 
-
+- https://plus.google.com/+Chainfire/posts/EC5MhqFFqMK
 
 # deactivate setup wizard
 
