@@ -1,3 +1,9 @@
+- [nexus images](https://developers.google.com/android/nexus/images)
+- `adb reboot-bootloader`
+- `./flash-all.sh` and wait for `finished. total time: 166.987s`
+
+--
+
 - `adb shell pm list packages -3 selendroid`
 - `adb shell am instrument -e main_activity`
 - `adb shell am force-stop my.pkg`
