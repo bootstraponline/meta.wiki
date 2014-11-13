@@ -18,6 +18,15 @@
 
 --
 
+# Install sudo access
+
+Auto root can be used without TWRP/ClockWork Mod.
+
+- [CF-Auto-Root](http://autoroot.chainfire.eu/) [details](https://plus.google.com/+Chainfire/posts/EC5MhqFFqMK)
+- `adb reboot-bootloader`
+- `fastboot boot CF-Auto-Root-grouper-nakasi-nexus7.img`
+- Install [adbd insecure](http://forum.xda-developers.com/showthread.php?t=1687590)
+
 # Install TWRP
 
 - `adb reboot-bootloader`
@@ -29,13 +38,6 @@ Flash [TWRP recovery](http://teamw.in/project/twrp2) for the specific device.
 `fastboot flash recovery openrecovery-twrp-2.8.1.0-grouper.img`
 
 Press volume down, select Recovery mode, then press power. The new recovery will be activatd.
-
-# install sudo access
-
-- [CF-Auto-Root](http://autoroot.chainfire.eu/)
-- [details](https://plus.google.com/+Chainfire/posts/EC5MhqFFqMK)
-
-- Use TWRP to flash the zip (not clockworkmod recovery)
 
 # deactivate setup wizard
 
