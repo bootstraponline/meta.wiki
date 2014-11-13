@@ -18,21 +18,17 @@ Nexus 7 \[2013\] (Wi-Fi) | razor  | flo     | [recovery](http://techerrata.com/b
 
 --
 
-# Install clockworkmod
+# Install TWRP
 
-Press and hold power button & volume down until device boots into fastboot mode or use `adb reboot-bootloader`
+- `adb reboot-bootloader`
+- `fastboot devices`  will list the device
+- `fastboot oem unlock` unlocks the bootloader & erases all data
 
-`fastboot devices`  will list the device
+Flash [TWRP recovery](http://teamw.in/project/twrp2) for the specific device.
 
-Unlock the bootloader
+`fastboot flash recovery openrecovery-twrp-2.8.1.0-grouper.img`
 
-`fastboot oem unlock`
-
-Flash [clockworkmod touch recovery](https://www.clockworkmod.com/rommanager) for the specific device.
-
-`fastboot flash recovery recovery-clockwork-touch-6.0.4.3-grouper.img`
-
-Press volume down, select Recovery mode, then press power. ClockworkMod Recovery v6.0.4.3 will be activated.
+Press volume down, select Recovery mode, then press power. The new recovery will be activatd.
 
 # install sudo access
 
