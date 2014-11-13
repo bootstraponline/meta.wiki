@@ -33,6 +33,13 @@ Auto root can be used without TWRP/ClockWork Mod.
 - `fastboot devices`  will list the device
 - `fastboot oem unlock` unlocks the bootloader & erases all data
 
+# Restore stock recovery
+
+Unzip the nexus zip and locate recovery.img
+
+- `adb reboot-bootloader`
+- `fastboot flash recovery recovery.img`
+
 Flash [TWRP recovery](http://teamw.in/project/twrp2) for the specific device.
 
 `fastboot flash recovery openrecovery-twrp-2.8.1.0-grouper.img`
