@@ -1,4 +1,11 @@
 - [nexus images](https://developers.google.com/android/nexus/images)
+
+                 nexus | build | bootloader
+                 -----:|:-----:|:----------
+Nexus 7 [2012] (Wi-Fi) | nakasi | grouper
+Nexus 7 [2013] (Wi-Fi) | razor  | flo
+
+---
 - `adb reboot-bootloader`
 - `./flash-all.sh` and wait for `finished. total time: 166.987s`
 
@@ -13,7 +20,7 @@
 
 # Install clockworkmod
 
-Press and hold power button & volume down until device boots into fastboot mode
+Press and hold power button & volume down until device boots into fastboot mode or use `adb reboot-bootloader`
 
 `fastboot devices`  will list the device
 
@@ -26,6 +33,12 @@ Flash [clockworkmod touch recovery](https://www.clockworkmod.com/rommanager) for
 `fastboot flash recovery recovery-clockwork-touch-6.0.4.3-grouper.img`
 
 Press volume down, select Recovery mode, then press power. ClockworkMod Recovery v6.0.4.3 will be activated.
+
+# install sudo access
+
+
+
+# deactivate setup wizard
 
 Mounts and Storage -> mount /system
 
