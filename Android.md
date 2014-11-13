@@ -1,9 +1,9 @@
 - [nexus images](https://developers.google.com/android/nexus/images)
 
-                 nexus | build | bootloader
-                 ----- | ----- | ----------
-Nexus 7 \[2012\] (Wi-Fi) | nakasi | grouper
-Nexus 7 \[2013\] (Wi-Fi) | razor  | flo
+                 nexus | build | bootloader | TWRP
+                 ----- | ----- | ---------- | ----
+Nexus 7 \[2012\] (Wi-Fi) | nakasi | grouper | [recovery](http://techerrata.com/browse/twrp2/grouper)
+Nexus 7 \[2013\] (Wi-Fi) | razor  | flo     | [recovery](http://techerrata.com/browse/twrp2/flo)
 
 ---
 - `adb reboot-bootloader`
@@ -36,7 +36,10 @@ Press volume down, select Recovery mode, then press power. ClockworkMod Recovery
 
 # install sudo access
 
-- https://plus.google.com/+Chainfire/posts/EC5MhqFFqMK
+- [CF-Auto-Root](http://autoroot.chainfire.eu/)
+- [details](https://plus.google.com/+Chainfire/posts/EC5MhqFFqMK)
+
+- Use TWRP to flash the zip (not clockworkmod recovery)
 
 # deactivate setup wizard
 
