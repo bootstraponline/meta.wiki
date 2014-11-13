@@ -2,8 +2,8 @@
 
                  nexus | build | bootloader
                  -----:|:-----:|:----------
-Nexus 7 [2012] (Wi-Fi) | nakasi | grouper
-Nexus 7 [2013] (Wi-Fi) | razor  | flo
+Nexus 7 \[2012\] (Wi-Fi) | nakasi | grouper
+Nexus 7 \[2013\] (Wi-Fi) | razor  | flo
 
 ---
 - `adb reboot-bootloader`
