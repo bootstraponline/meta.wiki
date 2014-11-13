@@ -2,8 +2,8 @@
 
                  nexus | build | bootloader | TWRP
                  ----- | ----- | ---------- | ----
-Nexus 7 \[2012\] (Wi-Fi) | nakasi | grouper | [recovery](http://techerrata.com/browse/twrp2/grouper)
-Nexus 7 \[2013\] (Wi-Fi) | razor  | flo     | [recovery](http://techerrata.com/browse/twrp2/flo)
+[Nexus 7 \[2012\] (Wi-Fi)](https://developers.google.com/android/nexus/images#nakasi) | nakasi | grouper | [recovery](http://techerrata.com/browse/twrp2/grouper)
+[Nexus 7 \[2013\] (Wi-Fi)](https://developers.google.com/android/nexus/images#razor) | razor  | flo     | [recovery](http://techerrata.com/browse/twrp2/flo)
 
 ---
 - `adb reboot-bootloader`
