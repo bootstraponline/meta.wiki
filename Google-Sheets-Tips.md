@@ -16,3 +16,16 @@ Now [Filter Views](https://support.google.com/drive/answer/3540681?hl=en) can be
 Filter [in one list and not another.](http://yogi--anand-consulting.blogspot.com/2012/02/yogimark-items-in-list1-that-are-in.html)
 
 - `=filter('sheet_1'!A:A,isna(match('sheet_1'!A:A,'sheet_2'!A:A,0)))`
+
+--
+
+Filter out one column based on the value of another.
+
+  A | B
+ --:|:--
+TRUE  | A
+FALSE | B
+
+- `=filter(B1:B, A1:A=TRUE)`
+
+Shows all values of B where column A is TRUE.
