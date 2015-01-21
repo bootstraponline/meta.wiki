@@ -4,7 +4,7 @@ Random notes about browser testing on Sauce Labs
 
 **[Element is not clickable at point](https://code.google.com/p/selenium/issues/detail?id=2766)**
 
-Chrome will only allow clicking on screen elements. On Sauce, this is difficult when the default screen resolution is very low. The solution is to use Windows or OS X < 10.9 and set the [screen resolution](https://docs.saucelabs.com/reference/test-configuration/#specifying-the-screen-resolution). Note that driver calls to resize the window larger than the screen resolution won't help.
+Chrome will only allow clicking on screen elements. On Sauce, this is difficult when the default screen resolution is very low. The solution is to use Windows or OS X < 10.9 and set the [screen resolution](https://docs.saucelabs.com/reference/test-configuration/#specifying-the-screen-resolution). Linux is not currently supported. Note that driver calls to resize the window larger than the screen resolution won't help.
 
 --
 
