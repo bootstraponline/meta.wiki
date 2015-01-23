@@ -29,8 +29,8 @@ Manually specify the version of Chrome on Sauce. Setting version to an empty str
 
 Set value on an input directly to avoid change event firing which happens on element.clear.
 
-```
+```ruby
 # Code from stackoverflow
 # http://stackoverflow.com/questions/25583641/set-value-of-input-instead-of-sendkeys-selenium-webdriver-nodejs
-driver.executeScript("arguments[0].setAttribute('value', arguments[1])", inputField, longstring);
+driver.execute_script("arguments[0].setAttribute('value', arguments[1])", inputField, longstring);
 ```
