@@ -24,3 +24,13 @@ browser.window.resize_to 1920, 1200
 --
 
 Manually specify the version of Chrome on Sauce. Setting version to an empty string will default to version 35.
+
+--
+
+Set value on an input directly to avoid change event firing which happens on element.clear.
+
+```
+# Code from stackoverflow
+# http://stackoverflow.com/questions/25583641/set-value-of-input-instead-of-sendkeys-selenium-webdriver-nodejs
+driver.executeScript("arguments[0].setAttribute('value', arguments[1])", inputField, longstring);
+```
