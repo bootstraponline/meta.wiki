@@ -28,6 +28,7 @@ Manually specify the version of Chrome on Sauce. Setting version to an empty str
 --
 
 Set value on an input directly to avoid change event firing which happens on element.clear.
+Some apps require the change event to fire so this won't work universally.
 
 ```ruby
 # Code from stackoverflow
