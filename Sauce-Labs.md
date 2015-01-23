@@ -20,3 +20,7 @@ browser.window.resize_to 1920, 1200
 - [Ruby](https://github.com/saucelabs/sauce_ruby/wiki/Cucumber-Parallel-Tutorial)
   - File based. [parallel_tests](https://github.com/grosser/parallel_tests)
   - Test based. [parallel_split_test](https://github.com/grosser/parallel_split_test)
+
+--
+
+Manually specify the version of Chrome on Sauce. Setting version to an empty string will default to version 35.
