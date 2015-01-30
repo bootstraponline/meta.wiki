@@ -16,7 +16,7 @@ Update all submodules according to remote tracking branch.
 
 --
 
-Change file name only.
+Change / rename file name only.
 
 `git mv -f README.md readme.md`
 
