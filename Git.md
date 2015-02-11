@@ -1,3 +1,12 @@
+Auto fixup (add to ~/.gitconfig). `git f` will automatically commit any changes and squash them into the previous commit retaining the commit message of the previous commit.
+
+```
+[alias]
+    f = "!sh -c '(git add . ; git commit --amend -C HEAD)' -"
+```
+
+--
+
 Clean merging (from http://stackoverflow.com/a/2763118)
 
 ```
