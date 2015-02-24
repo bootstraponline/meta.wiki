@@ -14,7 +14,7 @@ Selenium          | Free | Developers   | Unlimited        | Industry standard |
 
 - **Success stories** - Commercial tooling is marketed and sold to non-developers who have teams that don't know how to program. In general it's regarded as a worst practice in the industry. Test driven development success stories are built around hiring competent developers who use industry standards to create robust, maintainable, and scalable test suites. This isn't possible with record and playback.
 
-- **Quality** - The quality of R&P is severely limited in a number of ways. There's no code it's impossible to check in the tests to revision control and perform proper code review using standard tools. The vendor constricts how and where the tests can be run. Test maintenance is difficult as there are no integrated development environments to help with refactoring. With Selenium, it's easy to check code into github, perform code reviews on pull requests, run the tests on any vendor supporting the standard protocol, and maintain the tests using any IDE.
+- **Quality** - The quality of R&P is severely limited in a number of ways. There's no code so it's impossible to check in the tests to revision control and perform proper code review using standard tools. The vendor constricts how and where the tests can be run. Test maintenance is difficult as there are no integrated development environments to help with refactoring. With Selenium, it's easy to check code into github, perform code reviews on pull requests, run the tests on any vendor supporting the standard protocol, and maintain the tests using any IDE.
 
 #### Additional Resources
 
