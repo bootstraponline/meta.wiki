@@ -25,7 +25,7 @@ Auto root can be used without TWRP/ClockWork Mod.
 
 - [CF-Auto-Root](http://autoroot.chainfire.eu/) [details](https://plus.google.com/+Chainfire/posts/EC5MhqFFqMK)
 - `adb reboot-bootloader`
-- `fastboot boot CF-Auto-Root-grouper-nakasi-nexus7.img`
+- `fastboot boot image/CF-Auto-Root-grouper-nakasi-nexus7.img`
 - Install [adbd insecure](http://forum.xda-developers.com/showthread.php?t=1687590)
 
 # Install TWRP
