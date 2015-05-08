@@ -9,7 +9,7 @@ Chrome will only allow clicking on screen elements. On Sauce, this is difficult 
 
 ```ruby
 # ruby
-driver.manage.window.resize_to 1024, 768 # 1920, 1200
+driver.manage.window.resize_to 1024, 768
 ```
 
 --
