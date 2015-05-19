@@ -14,3 +14,7 @@
 - [needle](https://github.com/bfirsh/needle) based on 2009 abandonware [pdiff project.](pdiff.sourceforge.net)
 
 - [huxley](https://github.com/facebookarchive/huxley/blob/master/huxley/images.py) is officially abandonware and used a simple python PIL based algorithm for comparison
+
+- [visualception](https://github.com/DigitalProducts/codeception-module-visualception/blob/master/module/VisualCeption.php#L412) 100% php based, uses ImageMagick geometry comparison and the compare images function. difficult to setup.
+
+- [FBSnapshotTestCase](https://github.com/facebook/ios-snapshot-test-case/blob/master/FBSnapshotTestCase/UIImage%2BCompare.m#L85) actively maintained, objective c, compares images bytes. expects pixel perfect accuracy, any deviation will fail. not suitable for regular web diffing.
