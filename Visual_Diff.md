@@ -2,6 +2,14 @@
 - ImageMagick is used to [compare the images](https://github.com/bslatkin/dpxdt/blob/9c1b8d49d595950bb2d5a7509a538d49d2360357/dpxdt/tools/local_pdiff.py#L204)
 - http://www.idreamofuni.com/2015/05/how-shift-is-using-depicted.html
 
+---
+
+[gemini](https://github.com/gemini-testing/gemini) node.js based, relies on custom [looks-same](https://github.com/gemini-testing/looks-same/blob/13f016110c110a964afe3dfc7397d636e2a33459/index.js) image diff. used by yandex. 
+
+
+[csscritic](https://github.com/cburgmer/csscritic) node.js based uses npm [imagediff](https://www.npmjs.com/package/imagediff) for comparison
+
+---
 --
 
 - [wraith](https://github.com/BBC-News/wraith) uses [ImageMagick compare](https://github.com/BBC-News/wraith/blob/da96f037d1f3f7dcf522d70521dfea9d1bca5b79/lib/wraith/compare_images.rb#L30)
