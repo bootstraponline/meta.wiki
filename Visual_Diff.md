@@ -11,7 +11,7 @@
 [gemini](https://github.com/gemini-testing/gemini) node.js based, relies on custom javascript based [looks-same](https://github.com/gemini-testing/looks-same/blob/13f016110c110a964afe3dfc7397d636e2a33459/index.js) image diff. used by yandex. 
 
 
-[csscritic](https://github.com/cburgmer/csscritic) node.js based uses npm [imagediff](https://www.npmjs.com/package/imagediff) for comparison
+[csscritic](https://github.com/cburgmer/csscritic) node.js based uses javascript based [imagediff](https://www.npmjs.com/package/imagediff) for comparison
 
 ---
 --
