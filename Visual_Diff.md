@@ -23,7 +23,7 @@
 - [wraith](https://github.com/BBC-News/wraith) uses [ImageMagick compare](https://github.com/BBC-News/wraith/blob/da96f037d1f3f7dcf522d70521dfea9d1bca5b79/lib/wraith/compare_images.rb#L30)
     - not easy to setup & deploy, not well maintained (many bugs)
 
-- [wraith-selenium](https://github.com/andrewccadman/wraith-selenium) is abandonwar
+- [wraith-selenium](https://github.com/andrewccadman/wraith-selenium) is abandonware
 
 - [needle](https://github.com/bfirsh/needle) based on 2009 abandonware [pdiff project.](pdiff.sourceforge.net)
 
