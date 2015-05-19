@@ -4,6 +4,8 @@
 
 ---
 
+[webdrivercss](https://github.com/webdriverio/webdrivercss) node.js based. uses GraphicsMagick for comparison. advanced features such as defining specific areas to include or exclude. integrates with applitools. used by http://webdriver.io/ selenium bindings for node.js
+
 [PhantomCSS](https://github.com/Huddle/PhantomCSS) node.js based, relies on custom javascript based [resemble.js](https://github.com/Huddle/Resemble.js) for image comparison
  
 [gemini](https://github.com/gemini-testing/gemini) node.js based, relies on custom javascript based [looks-same](https://github.com/gemini-testing/looks-same/blob/13f016110c110a964afe3dfc7397d636e2a33459/index.js) image diff. used by yandex. 
