@@ -6,12 +6,13 @@
 - [airborne](https://github.com/brooklynDev/airborne) - Ruby RSpec API testing framework
 - [Behat](https://github.com/Behat/Behat) - PHP BDD framework
 - [rest-assured](https://github.com/jayway/rest-assured) - Java DSL for API testing
+- [vigia](https://github.com/lonelyplanet/vigia)- Ruby API Blueprint/RAML API integration testing
+- [dredd](https://github.com/apiaryio/dredd) - node.js API Blueprint API validation tool
 
 # Mock server
 
 - [wiremock](http://wiremock.org/) - Java mock web server
 - [api-mock](https://github.com/localmed/api-mock) - API Blueprint node.js mock web server
-- [vigia](https://github.com/lonelyplanet/vigia)- Ruby API Blueprint/RAML API integration testing
 
 # Proxy
 
