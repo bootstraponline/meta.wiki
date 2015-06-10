@@ -32,3 +32,7 @@
 - [visualception](https://github.com/DigitalProducts/codeception-module-visualception/blob/master/module/VisualCeption.php#L412) 100% php based, uses ImageMagick geometry comparison and the compare images function. difficult to setup.
 
 - [FBSnapshotTestCase](https://github.com/facebook/ios-snapshot-test-case/blob/master/FBSnapshotTestCase/UIImage%2BCompare.m#L85) actively maintained, objective c, compares images bytes. expects pixel perfect accuracy, any deviation will fail. not suitable for regular web diffing.
+
+---
+
+[applitools blog post of [17 frameworks for visual testing.](http://testautomation.applitools.com/post/105435804567/how-to-do-visual-testing-with-selenium)
