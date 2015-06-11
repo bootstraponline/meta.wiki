@@ -2,6 +2,8 @@
 - ImageMagick is used to [compare the images](https://github.com/bslatkin/dpxdt/blob/9c1b8d49d595950bb2d5a7509a538d49d2360357/dpxdt/tools/local_pdiff.py#L204)
 - http://www.idreamofuni.com/2015/05/how-shift-is-using-depicted.html
 
+- [backstopjs](https://garris.github.io/BackstopJS/) looks cool. does dom snapshots
+
 --
 
 [webdrivercss](https://github.com/webdriverio/webdrivercss) node.js based. uses GraphicsMagick for comparison. advanced features such as defining specific areas to include or exclude. integrates with applitools. used by http://webdriver.io/ selenium bindings for node.js
