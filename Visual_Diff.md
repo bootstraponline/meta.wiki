@@ -3,6 +3,7 @@
 - http://www.idreamofuni.com/2015/05/how-shift-is-using-depicted.html
 
 - [backstopjs](https://garris.github.io/BackstopJS/) looks cool. does dom snapshots
+- [galen](http://galenframework.com/) spec language and framework for visual testing.
 
 --
 
