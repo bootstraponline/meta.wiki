@@ -1,3 +1,4 @@
+- [VisualReview](https://github.com/xebia/VisualReview) integrates with protractor. [conf talk](https://www.youtube.com/watch?v=myhaGaAtrL8)
 - [dpxdt](https://github.com/bslatkin/dpxdt) is actively maintained, deploys to app engine.
 - ImageMagick is used to [compare the images](https://github.com/bslatkin/dpxdt/blob/9c1b8d49d595950bb2d5a7509a538d49d2360357/dpxdt/tools/local_pdiff.py#L204)
 - http://www.idreamofuni.com/2015/05/how-shift-is-using-depicted.html
