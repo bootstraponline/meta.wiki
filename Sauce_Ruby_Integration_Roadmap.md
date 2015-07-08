@@ -29,3 +29,11 @@
 #### Timeline
 
 Estimated timeline is 2-3 months. Gems will be transferred to the Sauce Labs organization after being used in a production test suite to ensure quality.
+
+#### Future
+
+After the initial scope is complete, it may make sense to migrate the following gems to Sauce as well. These gems already exist and are at 100% code coverage.
+
+- [sauce_platforms](https://github.com/bootstraponline/sauce_platforms) - Easily specify Sauce Platforms and get an immediate exception upon an invalid request.
+- [rspec_flake](https://github.com/bootstraponline/rspec_flake) - Measure flakiness of rspec tests on Sauce. Parses rspec_junit output to identify per file times (useful for improving parallel_tests performance)
+- [rspec_junit](https://github.com/bootstraponline/rspec_junit) - JUnit XML reporting for use with the Sauce Labs Jenkins plugin. Includes timing information about individual tests. 
