@@ -19,7 +19,7 @@ Note for Jacoco, a special JacocoRunner is required to work around [this android
 
 #### Spoon
 
-[Spoon](https://github.com/square/spoon) can be used to run the tests. By listening to the logcat logs (`com.android.ddmlib.logcat.LogCatListener`), a detailed html report is generated.
+[Spoon](https://github.com/square/spoon) can be used to run the tests. By listening to the logcat logs (`com.android.ddmlib.logcat.LogCatListener`), useful logs are generated (html, junit xml, etc.)
 
 ```
 # example from https://github.com/square/spoon
