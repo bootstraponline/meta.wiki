@@ -41,3 +41,9 @@ driver.execute_script("arguments[0].setAttribute('value', arguments[1])", inputF
 #### Mobile web on Sauce (selendroid via appium)
 
 Android `screen-resolution` desired capability is locked at 1024x768. The page load timeout (`driver.manage.timeouts.page_load`) is not supported for Android. It's better to define a white list of supported browsers for the page_load timeout. `driver.manage.window.resize_to` is not supported in Selendroid.
+
+Android emulators do not support executing JavaScript. It's not clear how to install a webdriver compliant browser (google chrome) on the Sauce emulators.
+```
+Selenium::WebDriver::Error::UnsupportedOperationError:
+     underlying webdriver instance does not support javascript
+```
