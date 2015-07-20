@@ -38,6 +38,6 @@ driver.execute_script("arguments[0].setAttribute('value', arguments[1])", inputF
 
 --
 
-#### Mobile web on Sauce
+#### Mobile web on Sauce (selendroid via appium)
 
-Android `screen-resolution` desired capability is locked at 1024x768. The page load timeout (`driver.manage.timeouts.page_load`) is not supported for Android. It's better to define a white list of supported browsers for the page_load timeout.
+Android `screen-resolution` desired capability is locked at 1024x768. The page load timeout (`driver.manage.timeouts.page_load`) is not supported for Android. It's better to define a white list of supported browsers for the page_load timeout. `driver.manage.window.resize_to` is not supported in Selendroid.
