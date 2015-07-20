@@ -35,3 +35,9 @@ Some apps require the change event to fire so this won't work universally.
 # http://stackoverflow.com/questions/25583641/set-value-of-input-instead-of-sendkeys-selenium-webdriver-nodejs
 driver.execute_script("arguments[0].setAttribute('value', arguments[1])", inputField, longstring);
 ```
+
+--
+
+#### Mobile web on Sauce
+
+Android `screen-resolution` desired capability is locked at 1024x768. The page load timeout (`driver.manage.timeouts.page_load`) is not supported for Android. It's better to define a white list of supported browsers for the page_load timeout.
