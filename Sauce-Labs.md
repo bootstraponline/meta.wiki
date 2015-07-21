@@ -47,3 +47,9 @@ Android emulators do not support executing JavaScript. It's not clear how to ins
 Selenium::WebDriver::Error::UnsupportedOperationError:
      underlying webdriver instance does not support javascript
 ```
+
+Must whitelist appium specific caps or they won't be sent to Sauce.
+
+```ruby
+config.whitelist 'deviceName'
+```
