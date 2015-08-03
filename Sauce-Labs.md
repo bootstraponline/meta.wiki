@@ -53,3 +53,8 @@ Must whitelist appium specific caps or they won't be sent to Sauce.
 ```ruby
 config.whitelist 'deviceName'
 ```
+
+#### appium iOS Safari simulator notes
+
+- `nativeWebTap` may be required to automate [video elements](https://github.com/appium/appium/issues/3246)
+- `readyState` may [have some issues](https://github.com/appium/appium/issues/5140)
