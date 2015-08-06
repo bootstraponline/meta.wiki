@@ -25,7 +25,7 @@
   - Pass metadata to Sauce such as pass/fail
   - Integrate properly with Sauce Jenkins plugin
   - Support modern Ruby and RSpec
-  - Retry support may be based on [rspec-rerun](https://github.com/dblock/rspec-rerun)
+  - Retry support (may be based on [rspec-rerun](https://github.com/dblock/rspec-rerun))
 
 #### Timeline
 
