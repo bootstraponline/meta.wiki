@@ -58,3 +58,9 @@ config.whitelist 'deviceName'
 
 - `nativeWebTap` may be required to automate [video elements](https://github.com/appium/appium/issues/3246)
 - `readyState` may [have some issues](https://github.com/appium/appium/issues/5140)
+
+--
+
+#### New resolutions
+
+Sauce expanded the available OS X resolutions [in response to customer feedback](https://saucelabs.ideas.aha.io/ideas/SLIDEA-I-72).
