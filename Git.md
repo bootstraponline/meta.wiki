@@ -1,3 +1,12 @@
+Track repo's master branch as a submodule.
+
+```bash
+git submodule add -b master git@github.com:USER/REPO.git
+git submodule update --init --recursive --remote
+```
+
+--
+
 Auto fixup (add to ~/.gitconfig). `git f` will automatically commit any changes and squash them into the previous commit retaining the commit message of the previous commit.
 
 ```
