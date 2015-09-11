@@ -1,6 +1,6 @@
 #### Protractor ports
 
-- [Ruby port](https://github.com/bootstraponline/angular_webdriver)
+- [Ruby port](https://github.com/bootstraponline/angular_webdriver) and [framework](https://github.com/bootstraponline/angular_automation)
 - [Java port](https://github.com/paul-hammant/ngWebDriver)
 - [Python port](https://github.com/kpodl/pytractor)
 
