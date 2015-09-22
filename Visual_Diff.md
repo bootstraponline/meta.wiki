@@ -1,3 +1,5 @@
+- [SeConf 2015 presentation on visual testing](https://www.youtube.com/watch?v=CHUuLdkFfm0)
+
 - [VisualReview](https://github.com/xebia/VisualReview) integrates with protractor. [conf talk](https://www.youtube.com/watch?v=myhaGaAtrL8). simple [Java pixel comparison](https://github.com/xebia/VisualReview/blob/master/src/main/java/com/xebia/visualreview/PixelComparator.java)
 - [gatling](https://github.com/gabrielrotbart/gatling) ?? another abandonware yet interesting approach to visual testing
 - [dpxdt](https://github.com/bslatkin/dpxdt) is actively maintained, deploys to app engine.
