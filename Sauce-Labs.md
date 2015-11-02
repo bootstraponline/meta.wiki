@@ -63,4 +63,4 @@ config.whitelist 'deviceName'
 
 #### New resolutions
 
-Sauce expanded the available OS X resolutions [in response to customer feedback](https://saucelabs.ideas.aha.io/ideas/SLIDEA-I-72).
+Sauce expanded the available OS X resolutions [in response to customer feedback](https://saucelabs.ideas.aha.io/ideas/SLIDEA-I-72). As of Nov 2 2015, there are [two resolutions](https://gist.github.com/bootstraponline/be4114b54395ae1c4e3b) that work on all platforms. They are 1024x768 and 1280x1024.
