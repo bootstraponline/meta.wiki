@@ -239,6 +239,10 @@ git checkout pr/master
 
 > git config --global branch.autosetuprebase always
 
+[pull.rebase](https://coderwall.com/p/tnoiug/rebase-by-default-when-doing-git-pull)
+
+> git config --global pull.rebase true
+
 ---
 
 [Lightweight tagging](http://git-scm.com/book/en/Git-Basics-Tagging)
