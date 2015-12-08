@@ -235,11 +235,11 @@ git checkout pr/master
 
 ---
 
-[Git pull and auto rebase](http://stackoverflow.com/questions/8509396/git-pull-results-in-extraneous-merge-branch-messages-in-commit-log)
+`git < 1.7.9` [Git pull and auto rebase](http://stackoverflow.com/questions/8509396/git-pull-results-in-extraneous-merge-branch-messages-in-commit-log)
 
 > git config --global branch.autosetuprebase always
 
-[pull.rebase](https://coderwall.com/p/tnoiug/rebase-by-default-when-doing-git-pull)
+`git >= 1.7.9` [pull.rebase](https://coderwall.com/p/tnoiug/rebase-by-default-when-doing-git-pull) 
 
 > git config --global pull.rebase true
 
