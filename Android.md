@@ -30,6 +30,7 @@ Auto root can be used without TWRP/ClockWork Mod.
 
 # Install TWRP
 
+- `adb devices` will list the device
 - `adb reboot-bootloader`
 - `fastboot devices`  will list the device
 - `fastboot oem unlock` unlocks the bootloader & erases all data
