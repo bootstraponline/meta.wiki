@@ -1,4 +1,26 @@
-## Grant docker user root
+**Stop & Remove all containers**
+
+Use -v to delete the volume associated with the container.
+[Fixes no space left on disk.](http://stackoverflow.com/a/32826433)
+
+```
+docker stop $(docker ps -a -q)
+docker rm -v $(docker ps -a -q)
+```
+
+**Delete untagged images**
+- `docker rmi -f $(docker images -qf "dangling=true")`
+
+**Delete tagged image**
+- `docker rmi -f image_tag`
+
+**List all images**
+- `docker images`
+
+**Tag image**
+- `docker tag a12345b6789c image_tag`
+
+**Grant docker user root**
 
 Used only for debugging.
 
