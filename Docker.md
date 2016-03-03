@@ -20,6 +20,9 @@ docker rm -v $(docker ps -a -q)
 **Tag image**
 - `docker tag a12345b6789c image_tag`
 
+**Remove tag**
+- `docker rmi image_tag`
+
 **Grant docker user root**
 
 Used only for debugging.
