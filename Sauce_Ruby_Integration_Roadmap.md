@@ -30,7 +30,7 @@
 #### Finished
 
 - New parallel execution gem [test-queue-split](https://rubygems.org/gems/test-queue-split) (based on test-queue)
-- sauce_ruby gem replacement [sauce_rspec](https://rubygems.org/gems/sauce_rspec)
+- sauce_ruby gem replacement [sauce_rspec](https://github.com/bootstraponline/sauce_rspec)
 - [rspec-retry](https://github.com/NoRedInk/rspec-retry) works as is for retrying failed tests
 
 #### Timeline
