@@ -27,6 +27,12 @@
   - Support modern Ruby and RSpec
   - Retry support (may be based on [rspec-rerun](https://github.com/dblock/rspec-rerun))
 
+#### Finished
+
+- New parallel execution gem [test-queue-split](https://rubygems.org/gems/test-queue-split) (based on test-queue)
+- sauce_ruby gem replacement [sauce_rspec](https://rubygems.org/gems/sauce_rspec)
+- [rspec-retry](https://github.com/NoRedInk/rspec-retry) works as is for retrying failed tests
+
 #### Timeline
 
 Estimated timeline is 2-3 months. Gems will be transferred to the Sauce Labs organization after being used in a production test suite to ensure quality.
