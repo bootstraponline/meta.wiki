@@ -1,6 +1,6 @@
 # Small emoji
 
-`emoji͸`
+`:+1:͸`
 
 ```
 http://unicode-table.com/en/#0378
