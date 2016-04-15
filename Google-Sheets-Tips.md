@@ -1,3 +1,10 @@
+Count a String value
+
+- `=COUNTIF(A:A;"value")`
+
+---
+
+
 List if the website is included.
 
 - `=ARRAYFORMULA(IF( ISNUMBER(FIND("example.com", A2:A)), "Yes", "No"))`
