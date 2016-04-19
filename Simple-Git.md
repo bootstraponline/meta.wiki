@@ -52,7 +52,7 @@ Type git status to see both modified:
 HEAD = what's on GitHub (your local fork)
 2 = your local commit
 
-Select the HEAD version (GitHub) and delete the rest.
+Select the local version (2) and delete the rest.
 
 ```
 <<<<<<< HEAD
@@ -64,7 +64,7 @@ A test repository2
 
 becomes
 
-`A test repository1`
+`A test repository2`
 
 Now add the change
 
