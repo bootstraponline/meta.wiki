@@ -23,6 +23,7 @@ This will rebase your local master branch onto the upstream master branch
 Make a change in our local readme and commit. 
 
 ```
+echo "A test repository2" > readme.md
 git add .
 git commit -am "2"
 ```
