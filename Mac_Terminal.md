@@ -21,6 +21,20 @@
   - `cd fonts; ./install.sh`
   - `iTerm2` → `Preferences...` → `Profiles` → `Text` → `Change Font` → `Meslo LG M DZ Regular for Powerline`
 
+--
+
+Custom alias.
+
+Open the `Command Palette` in visual studio code then type `shell command` and click `Shell Command: Install 'code' command in PATH`
+
+```
+$ code ~/.oh-my-zsh/custom/alias.zsh
+c=$HOME/code
+custom=$HOME/.oh-my-zsh/custom
+alias o=code
+```
+
+--
 General usage tip:
 
 - Store code in `~/code`. `Make Alias` on desktop so it's easy to reach via Finder.
