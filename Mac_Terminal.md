@@ -14,7 +14,7 @@
   - `DEFAULT_USER="your_username"`
   - `plugins=(git)`
 
-- Install 
+- Install powerline font
   - `git clone https://github.com/powerline/fonts.git`
   - `cd fonts; ./install.sh`
   - `iTerm2` → `Preferences...` → `Profiles` → `Text` → `Change Font` → `Meslo LG M DZ Regular for Powerline`
