@@ -418,11 +418,13 @@ git checkout -b newBranch upstream/master
 
 * http://stackoverflow.com/questions/1683531/how-to-import-existing-git-repository-into-another
 
-`git clean -dn`
-
 Force clean:
 
-`git clean -df`
+`git clean -dfx`
+
+Force clean dry run:
+
+`git clean -dfxn`
 
 * http://stackoverflow.com/questions/673407/how-do-i-clear-my-local-working-directory-in-git
 
