@@ -30,13 +30,19 @@ Open the `Command Palette` in visual studio code then type `shell command` and c
 ```
 $ code ~/.oh-my-zsh/custom/custom.zsh
 c=$HOME/code
-alias zshconfig="code ~/.zshrc"
-alias zshcustom="code $HOME/.oh-my-zsh/custom/custom.zsh"
-alias o=code
+alias o="code --disable-extensions --reuse-window"
+alias zshconfig="o ~/.zshrc"
+alias zshcustom="o $HOME/.oh-my-zsh/custom/custom.zsh"
+
 cd c # set default dir
 ```
 
---
+---
+
+[ZSH Git Cheat Sheet](https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet)
+
+---
+
 General usage tip:
 
 - Store code in `~/code`. `Make Alias` on desktop so it's easy to reach via Finder.
