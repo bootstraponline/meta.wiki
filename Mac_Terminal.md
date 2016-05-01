@@ -1,3 +1,5 @@
+# iTerm2 & ZSH on Mac
+
 - Install [iTerm2 beta](http://iterm2.com/downloads.html) via brew
   - `brew install Caskroom/versions/iterm2-beta`
 
