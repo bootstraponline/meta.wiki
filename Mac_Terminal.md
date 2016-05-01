@@ -28,10 +28,12 @@ Custom alias.
 Open the `Command Palette` in visual studio code then type `shell command` and click `Shell Command: Install 'code' command in PATH`
 
 ```
-$ code ~/.oh-my-zsh/custom/alias.zsh
+$ code ~/.oh-my-zsh/custom/custom.zsh
 c=$HOME/code
-custom=$HOME/.oh-my-zsh/custom
+alias zshconfig="code ~/.zshrc"
+alias zshcustom="code $HOME/.oh-my-zsh/custom/custom.zsh"
 alias o=code
+cd c # set default dir
 ```
 
 --
