@@ -18,3 +18,7 @@
   - `git clone https://github.com/powerline/fonts.git`
   - `cd fonts; ./install.sh`
   - `iTerm2` → `Preferences...` → `Profiles` → `Text` → `Change Font` → `Meslo LG M DZ Regular for Powerline`
+
+General usage tip:
+
+- Store code in `~/code`. `Make Alias` on desktop so it's easy to reach via Finder.
