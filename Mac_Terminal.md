@@ -46,9 +46,9 @@ reloadzsh() {
 
 ZSH shortcuts:
 
-Ctrl + U = clear
-Ctrl + A = go to start
-Ctrl + E = go to end
+- Ctrl + U = Clear
+- Ctrl + A = Go to start
+- Ctrl + E = Go to end
 
 `Preferences → Profile → General → Working directory....`
 
