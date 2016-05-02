@@ -33,13 +33,24 @@ c=$HOME/code
 alias o="code --disable-extensions --reuse-window"
 alias zshconfig="o ~/.zshrc"
 alias zshcustom="o $HOME/.oh-my-zsh/custom/custom.zsh"
+alias dnscustom="o /usr/local/etc/dnsmasq.conf" 
 
-cd c # set default dir
+reloadzsh() {
+    source ~/.zshrc
+}
 ```
 
 ---
 
 [ZSH Git Cheat Sheet](https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet)
+
+ZSH shortcuts:
+
+Ctrl + U = clear
+Ctrl + A = go to start
+Ctrl + E = go to end
+
+`Preferences → Profile → General → Working directory....`
 
 ---
 
