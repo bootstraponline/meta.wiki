@@ -33,7 +33,6 @@ c=$HOME/code
 alias o="code --disable-extensions --reuse-window"
 alias zshconfig="o ~/.zshrc"
 alias zshcustom="o $HOME/.oh-my-zsh/custom/custom.zsh"
-alias dnscustom="o /usr/local/etc/dnsmasq.conf" 
 
 reloadzsh() {
     source ~/.zshrc
