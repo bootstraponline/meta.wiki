@@ -48,6 +48,18 @@ ZSH shortcuts:
 - Ctrl + U = Clear
 - Ctrl + A = Go to start
 - Ctrl + E = Go to end
+- ⌥← = Back one word (option + left arrow)
+- ⌥→ = Forward one word (option + right arrow)
+
+#### Add word jumping to iTerm2
+Configure left ⌥ to act as `+Esc` then add Escape codes for `⌥←` and `⌥→`
+
+<img width="472" alt="word_jump_left" src="https://cloud.githubusercontent.com/assets/1173057/14946799/73a604b2-0ff6-11e6-9843-a51802a2c661.png">
+<img width="420" alt="word_jump_right" src="https://cloud.githubusercontent.com/assets/1173057/14946797/6fdfd150-0ff6-11e6-8dd7-f3e31f10eeb8.png">
+
+---
+
+Set working directory.
 
 `Preferences → Profile → General → Working directory....`
 
