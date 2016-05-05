@@ -61,7 +61,10 @@ Configure left ⌥ to act as `+Esc` then add Escape codes for `⌥←` and `⌥�
 
 Set working directory.
 
-`Preferences → Profile → General → Working directory....`
+`Preferences → Profile → General → Working directory.... → Advanced Configuration`
+
+- `Working Directory for New Windows` → `~/code`
+- `Working Directory for New Tabs` → Reuse previous session's directory
 
 ---
 
