@@ -38,3 +38,9 @@ tar czPf jobs.tar -T /tmp/jobs.txt
 ```bash
 scp username@the.example.com:/tmp/jobs.tar .
 ```
+
+---
+
+## OPEs & Nodes Plus
+
+The OPE must be set the `-persistent` flag to be configurable with the Nodes Plus plugin.
