@@ -1,4 +1,8 @@
-Count a String value
+Count number of non-blank values:
+
+- `=COUNTA(B:B)`
+
+Count a String value:
 
 - `=COUNTIF(A:A;"value")`
 
