@@ -7,8 +7,8 @@ Windows file system is at: `/mnt/c`
 ## Install Git
 
 ```
-sudo add-apt-repository ppa:git-core/ppa
-sudo apt-get update; sudo apt-get upgrade -y; sudo apt-get dist-upgrade -y
+sudo add-apt-repository ppa:git-core/ppa; \
+sudo apt-get update; sudo apt-get upgrade -y; sudo apt-get dist-upgrade -y; \
 sudo apt-get install -y git
 ```
 
