@@ -24,6 +24,7 @@ git config --global core.autocrlf true
 - `sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"`
 - `git clone https://github.com/powerline/fonts.git powerline_fonts`
   - Double click to install `fonts/Meslo/Meslo LG M DZ Regular for Powerline.otf`
+    ![](https://cloud.githubusercontent.com/assets/1173057/16543503/ab5809ca-408c-11e6-9e36-91f55f9a8aed.png)
 - [Install latest release of ConEmu](https://github.com/Maximus5/ConEmu/releases)
   - Configure font. Settings → Main → Main console font
   - Configure style. Settings → Features → Colors → Schemes → `<Solarized (Luke Maciak)>`
