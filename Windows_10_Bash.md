@@ -68,6 +68,12 @@ sudo sh -c "echo /bin/zsh >> /etc/shells"
 chsh -s /bin/zsh
 ```
 
+## Oh My ZSH
+
+```
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+```
+
 ## Update Ubuntu Release
 
 [Update to Xenial](https://github.com/Microsoft/BashOnWindows/issues/482#issuecomment-228089238)
