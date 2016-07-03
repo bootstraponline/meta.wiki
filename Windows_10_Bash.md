@@ -44,6 +44,7 @@ git config --global core.autocrlf true
     - `nano ~/.oh-my-zsh/custom/custom.zsh`
 
 ```
+# c loads the code directory
 alias c="/mnt/c/Users/surface/code"
 
 alias zshconfig="nano ~/.zshrc"
@@ -54,8 +55,6 @@ reloadzsh() {
 }
 ```
 
-    - Source the file to load the methods. `source ~/.zshrc`
-    - Now `c` will navigate to the code folder.
 
 ## Update Ubuntu Release
 
