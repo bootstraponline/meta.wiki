@@ -29,7 +29,7 @@ Open the `Command Palette` in visual studio code then type `shell command` and c
 
 ```
 $ code ~/.oh-my-zsh/custom/custom.zsh
-c=$HOME/code
+alias c="$HOME/code"
 alias o="code --disable-extensions --reuse-window"
 alias zshconfig="o ~/.zshrc"
 alias zshcustom="o $HOME/.oh-my-zsh/custom/custom.zsh"
