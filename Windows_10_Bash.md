@@ -35,6 +35,9 @@ git config --global core.autocrlf true
 - Edit `~/.bashrc` to start with `exec zsh`. This will launch ZSH by default.
   - `nano ~/.bashrc`
     - Ctrl+O then Ctrl+X
+- Set `bash` as the default startup terminal.
+    - Settings → Startup → Command line
+    ![](https://cloud.githubusercontent.com/assets/1173057/16543570/fd5baf68-408e-11e6-879f-17ac460b834f.png)
 
 ## Update Ubuntu Release
 
