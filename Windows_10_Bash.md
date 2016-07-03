@@ -51,7 +51,7 @@ alias zshcustom="nano $HOME/.oh-my-zsh/custom/custom.zsh"
 reloadzsh() {
     source ~/.zshrc
 }
-``
+```
     - Source the file to load the methods. `source ~/.zshrc`
     - Now `c` will navigate to the code folder.
 
