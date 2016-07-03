@@ -48,7 +48,7 @@ git config --global core.autocrlf true
 alias c="/mnt/c/Users/surface/code"
 
 alias zshconfig="nano ~/.zshrc"
-alias zshcustom="nano $HOME/.oh-my-zsh/custom/custom.zsh"
+alias zshcustom="nano ~/.oh-my-zsh/custom/custom.zsh"
 
 reloadzsh() {
     source ~/.zshrc
