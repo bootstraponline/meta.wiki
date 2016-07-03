@@ -20,6 +20,8 @@ git config --global core.autocrlf true
 
 ## Install ZSH
 
+Based on [this gist](https://gist.github.com/m45t3r/9790552)
+
 ```bash
 # Look at `debian\rules` from the Ubuntu debian tar. `zsh_5.2-3ubuntu1.debian.tar.xz`
 # http://launchpad.net/ubuntu/+source/zsh
@@ -27,6 +29,7 @@ git config --global core.autocrlf true
 # sudo apt-get build-dep zsh # this fails :(
 sudo apt-get install -y build-essential autoconf yodl libncursesw5-dev texinfo
 
+# Note that ./Util/preconfig from the src repo fails on Windows Bash so use the tar release.
 wget http://www.zsh.org/pub/zsh-5.2.tar.xz
 tar -xvf zsh-5.2.tar.xz
 cd zsh-5.2
@@ -55,8 +58,14 @@ cd zsh-5.2
     --disable-dynamic-nss \
     LDFLAGS="-Wl,--as-needed -g -Wl,-Bsymbolic-functions -Wl,-z,relro"
 
-make
-sudo make install
+make -j4
+make check # 37 successful test scripts, 2 failures, 8 skipped
+
+sudo make install # fails :(
+
+# Use ZSH by default
+sudo sh -c "echo /bin/zsh >> /etc/shells"
+chsh -s /bin/zsh
 ```
 
 ## Update Ubuntu Release
