@@ -70,12 +70,15 @@ chsh -s /bin/zsh
 
 ## Update Ubuntu Release
 
-Update to Xenial (not working):
+[Update to Xenial](https://github.com/Microsoft/BashOnWindows/issues/482#issuecomment-228089238)
 
-- `sudo do-release-upgrade -d`
+- Must remove password from sudo or terminal will timeout waiting for password.
+  - `/etc/sudoers`
+- `sudo do-release-upgrade -f DistUpgradeViewNonInteractive -d`
+- `sudo dpkg --configure -a`
+- `sudo apt-get update; sudo apt-get upgrade -y; sudo apt-get dist-upgrade -y; sudo apt-get autoremove -y`
 
-
-## Reset Ubuntu
+## Reset Ubuntu (from cmd.exe)
 
 ```
 lxrun /uninstall /full
