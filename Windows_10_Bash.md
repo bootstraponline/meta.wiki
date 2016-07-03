@@ -33,7 +33,7 @@ git config --global core.autocrlf true
 - Edit `~/.zshrc` and set theme to `agnoster`
     ![](https://cloud.githubusercontent.com/assets/1173057/16543499/9b283228-408c-11e6-99da-04908a6b9262.png)
 - Edit `~/.bashrc` to start with `exec zsh`. This will launch ZSH by default.
-  - `nano ~/.bash.rc`
+  - `nano ~/.bashrc`
     - Ctrl+O then Ctrl+X
 
 ## Update Ubuntu Release
