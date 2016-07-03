@@ -20,7 +20,7 @@ git config --global core.autocrlf true
 
 ## Oh My ZSH
 
-- `sudo apt-get install zsh`
+- `sudo apt-get install -y zsh`
 - `sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"`
 - `git clone https://github.com/powerline/fonts.git powerline_fonts`
   - Double click to install `fonts/Meslo/Meslo LG M DZ Regular for Powerline.otf`
