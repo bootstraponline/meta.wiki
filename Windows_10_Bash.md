@@ -21,6 +21,7 @@ git config --global core.autocrlf true
 ## Install ZSH
 
 ```bash
+# Look at `debian\rules` from the Ubuntu debian tar. `zsh_5.2-3ubuntu1.debian.tar.xz`
 # http://launchpad.net/ubuntu/+source/zsh
 
 # sudo apt-get build-dep zsh # this fails :(
@@ -30,7 +31,30 @@ wget http://www.zsh.org/pub/zsh-5.2.tar.xz
 tar -xvf zsh-5.2.tar.xz
 cd zsh-5.2
 
-./configure
+./configure \
+    --prefix=/usr \
+    --mandir=/usr/share/man \
+    --bindir=/bin \
+    --infodir=/usr/share/info \
+    --enable-maildir-support \
+    --enable-max-jobtable-size=256 \
+    --enable-etcdir=/etc/zsh \
+    --enable-function-subdirs \
+    --enable-site-fndir=/usr/local/share/zsh/site-functions \
+    --enable-fndir=/usr/share/zsh/functions \
+    --with-tcsetpgrp \
+    --with-term-lib="ncursesw tinfo" \
+    --enable-cap \
+    --enable-pcre \
+    --enable-readnullcmd=pager \
+    --enable-custom-patchlevel=Debian \
+    --enable-additional-fpath=/usr/share/zsh/vendor-functions,/usr/share/zsh/vendor-completions \
+    --disable-ansi2knr \
+    --disable-dynamic \
+    --enable-ldflags=-static \
+    --disable-dynamic-nss \
+    LDFLAGS="-Wl,--as-needed -g -Wl,-Bsymbolic-functions -Wl,-z,relro"
+
 make
 sudo make install
 ```
@@ -49,6 +73,7 @@ lxrun /uninstall /full
 
 lxrun /install /y
 ```
+
 
 
 
