@@ -32,6 +32,8 @@ git config --global core.autocrlf true
     ![](https://cloud.githubusercontent.com/assets/1173057/16543501/a21d3aa6-408c-11e6-8290-da52efcf84dd.png)
 - Edit `~/.zshrc` and set theme to `agnoster`
     ![](https://cloud.githubusercontent.com/assets/1173057/16543499/9b283228-408c-11e6-99da-04908a6b9262.png)
+- Uncomment `DISABLE_LS_COLORS="true"` in `~/.zshrc`
+  - By default all permissions are 777 which makes the folders difficult to read when using ls coloring.
 - Edit `~/.bashrc` to start with `exec zsh`. This will launch ZSH by default.
   - `nano ~/.bashrc`
     - Ctrl+O then Ctrl+X
