@@ -31,11 +31,10 @@ git config --global core.autocrlf true
   - Configure style. Settings → Features → Colors → Schemes → `<Solarized (Luke Maciak)>`
     ![](https://cloud.githubusercontent.com/assets/1173057/16543501/a21d3aa6-408c-11e6-8290-da52efcf84dd.png)
 - Edit `~/.zshrc` and set theme to `agnoster`
+    ![](https://cloud.githubusercontent.com/assets/1173057/16543499/9b283228-408c-11e6-99da-04908a6b9262.png)
 - Edit `~/.bashrc` to start with `exec zsh`. This will launch ZSH by default.
   - `nano ~/.bash.rc`
     - Ctrl+O then Ctrl+X
-
-![](https://cloud.githubusercontent.com/assets/1173057/16543499/9b283228-408c-11e6-99da-04908a6b9262.png)
 
 ## Update Ubuntu Release
 
