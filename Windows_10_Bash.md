@@ -75,6 +75,7 @@ chsh -s /bin/zsh
 - Must remove password from sudo or terminal will timeout waiting for password.
   - `/etc/sudoers`
 - `sudo do-release-upgrade -f DistUpgradeViewNonInteractive -d`
+  - Wait a while. Ignore any errors.
 - `sudo dpkg --configure -a`
 - `sudo apt-get update; sudo apt-get upgrade -y; sudo apt-get dist-upgrade -y; sudo apt-get autoremove -y`
 
