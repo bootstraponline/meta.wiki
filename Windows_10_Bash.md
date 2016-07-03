@@ -25,9 +25,13 @@ git config --global core.autocrlf true
 - `git clone https://github.com/powerline/fonts.git powerline_fonts`
   - Double click to install `fonts/Meslo/Meslo LG M DZ Regular for Powerline.otf`
 - [Install latest release of ConEmu](https://github.com/Maximus5/ConEmu/releases)
-  - Configure font. Settings -> Main -> Main console font
-  - Configure style. Settings -> Features -> Colors -> Schemes -> `<Solarized (Luke Maciak)>`
+  - Configure font. Settings → Main → Main console font
+  - Configure style. Settings → Features → Colors → Schemes → `<Solarized (Luke Maciak)>`
+    ![](https://cloud.githubusercontent.com/assets/1173057/16543501/a21d3aa6-408c-11e6-8290-da52efcf84dd.png)
 - `exec zsh` Launch ZSH
+- Edit `~/.zshrc` and set theme to `agnoster`
+
+![](https://cloud.githubusercontent.com/assets/1173057/16543499/9b283228-408c-11e6-99da-04908a6b9262.png)
 
 ## Update Ubuntu Release
 
@@ -51,9 +55,7 @@ lxrun /install /y
 ## Notes
 
 - [ZSH from Source](https://gist.github.com/m45t3r/9790552). Easier to just update Ubuntu to get newer packages.
-
-
-
+- [Images stored here](https://gist.github.com/bootstraponline/f9d32747439c2ebbccb8c82217ef36df)
 
 
 
