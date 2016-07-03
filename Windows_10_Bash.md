@@ -40,6 +40,20 @@ git config --global core.autocrlf true
 - Set `bash` as the default startup terminal.
     - Settings → Startup → Command line
     ![](https://cloud.githubusercontent.com/assets/1173057/16543570/fd5baf68-408e-11e6-879f-17ac460b834f.png)
+- Add custom method to go to code directory.
+    - `nano ~/.oh-my-zsh/custom/custom.zsh`
+```
+alias c="/mnt/c/Users/surface/code"
+
+alias zshconfig="nano ~/.zshrc"
+alias zshcustom="nano $HOME/.oh-my-zsh/custom/custom.zsh"
+
+reloadzsh() {
+    source ~/.zshrc
+}
+``
+    - Source the file to load the methods. `source ~/.zshrc`
+    - Now `c` will navigate to the code folder.
 
 ## Update Ubuntu Release
 
