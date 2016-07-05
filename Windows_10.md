@@ -1,0 +1,2 @@
+[Disable double tap to drag.](https://www.microsoft.com/surface/en-us/support/hardware-and-drivers/touchpad-a-builtin-mouse?os=windows-10)
+  - `Settings` > `Devices` > `Mouse & touchpad` > `Allow double-tap and drag`
