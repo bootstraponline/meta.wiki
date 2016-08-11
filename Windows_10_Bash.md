@@ -12,7 +12,7 @@ sudo -i
 apt-add-repository -y ppa:brightbox/ruby-ng \
  && apt-get update \
  && apt-get install -y \
-      ruby2.3\
+      ruby2.3 \
       ruby2.3-dev \
       make \
       imagemagick \
