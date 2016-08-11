@@ -93,8 +93,8 @@ reloadzsh() {
 
 [Update to Xenial](https://github.com/Microsoft/BashOnWindows/issues/482#issuecomment-228089238)
 
-- Must remove password from sudo or terminal will timeout waiting for password.
-  - `/etc/sudoers`
+- Activate interactive sudo to prevent terminal from asking for a password.
+  - `sudo -i`
 - `sudo do-release-upgrade -f DistUpgradeViewNonInteractive -d`
   - Wait a while. Ignore any errors. May have to Ctrl+C and then invoke dpkg to finish package config.
 - `sudo dpkg --configure -a`
