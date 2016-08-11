@@ -4,6 +4,38 @@ Path to Bash filesystem: `%localappdata%\Lxss`
 
 Windows file system is at: `/mnt/c`
 
+## Install Ruby
+
+```
+# code from https://github.com/instructure/dockerfiles/blob/master/ruby/2.3/Dockerfile
+sudo -i
+apt-add-repository -y ppa:brightbox/ruby-ng \
+ && apt-get update \
+ && apt-get install -y \
+      ruby2.3\
+      ruby2.3-dev \
+      make \
+      imagemagick \
+      libbz2-dev \
+      libcurl4-openssl-dev \
+      libevent-dev \
+      libffi-dev \
+      libglib2.0-dev \
+      libjpeg-dev \
+      libmagickcore-dev \
+      libmagickwand-dev \
+      libmysqlclient-dev \
+      libncurses-dev \
+      libpq-dev \
+      libreadline-dev \
+      libsqlite3-dev \
+      libssl-dev \
+      libxml2-dev \
+      libxslt-dev \
+      libyaml-dev \
+      zlib1g-dev
+```
+
 ## Install Git
 
 ```
