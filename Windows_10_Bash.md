@@ -95,6 +95,7 @@ reloadzsh() {
 
 - Activate interactive sudo to prevent terminal from asking for a password.
   - `sudo -i`
+- `sudo apt-get update; sudo apt-get upgrade -y; sudo apt-get dist-upgrade -y; sudo apt-get autoremove -y`
 - `sudo do-release-upgrade -f DistUpgradeViewNonInteractive -d`
   - Wait a while. Ignore any errors. May have to Ctrl+C and then invoke dpkg to finish package config.
 - `sudo dpkg --configure -a`
