@@ -341,6 +341,13 @@ Updating submodules.
 
 > git submodule update --init
 
+
+---
+
+[List unique authors.](http://www.commandlinefu.com/commands/view/4519/list-all-authors-of-a-particular-git-project)
+
+> git log --format='%aN <%aE>' | sort -u
+
 ---
 
 
