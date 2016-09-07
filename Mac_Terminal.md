@@ -20,6 +20,7 @@
   - `git clone https://github.com/powerline/fonts.git`
   - `cd fonts; ./install.sh`
   - `iTerm2` → `Preferences...` → `Profiles` → `Text` → `Change Font` → `Meslo LG M DZ Regular for Powerline`
+    - Make sure to uncheck `Use a different font for non-ASCII text`. If this is checked, the Git symbols won't render correctly.
 
 --
 
