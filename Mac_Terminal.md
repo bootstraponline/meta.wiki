@@ -32,11 +32,15 @@ Open the `Command Palette` in visual studio code then type `shell command` and c
 $ code ~/.oh-my-zsh/custom/custom.zsh
 alias c="$HOME/code"
 alias o="code --disable-extensions --reuse-window"
-alias zshconfig="o ~/.zshrc"
-alias zshcustom="o $HOME/.oh-my-zsh/custom/custom.zsh"
+alias zshconfig="o \"$HOME/.zshrc\""
+alias zshcustom="o \"$HOME/.oh-my-zsh/custom/custom.zsh\""
+alias zshreload=". ~/.zshrc"
+alias dd="rm -rf \"$HOME/Library/Developer/Xcode/DerivedData\""
+alias ddo="open \"$HOME/Library/Developer/Xcode/DerivedData\""
 
-reloadzsh() {
-    source ~/.zshrc
+mc() {
+  mkdir "$@"
+  cd "$@"
 }
 ```
 
