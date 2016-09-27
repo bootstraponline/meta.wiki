@@ -63,7 +63,7 @@ Configure left ⌥ to act as `+Esc` then add Escape codes for `⌥←` and `⌥�
 
 --
 
-Set working directory.
+Set working directory
 
 `Preferences → Profile → General → Working directory.... → Advanced Configuration`
 
@@ -72,7 +72,7 @@ Set working directory.
 
 --
 
-General usage tip:
+General usage tip
 
 - Store code in `~/code`. `Make Alias` on desktop so it's easy to reach via Finder.
 
