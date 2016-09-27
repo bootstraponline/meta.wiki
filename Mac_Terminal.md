@@ -81,3 +81,10 @@ General usage tip:
 Jump directly to a location in a path
 
 - `Option + Click`
+
+---
+
+History info
+
+- `cat ~/.zsh_history`
+- `history`
