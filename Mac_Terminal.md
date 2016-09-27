@@ -1,7 +1,6 @@
 # iTerm2 & ZSH on Mac
 
-- Install [iTerm2 beta](http://iterm2.com/downloads.html) via brew
-  - `brew install Caskroom/versions/iterm2-beta`
+- Install [iTerm2 stable](http://iterm2.com/downloads.html)
 
 - Install [solarized dark](http://ethanschoonover.com/solarized) iTerm colors.
   - `wget https://raw.github.com/altercation/solarized/master/iterm2-colors-solarized/Solarized%20Dark.itermcolors`
