@@ -43,7 +43,7 @@ mc() {
 }
 ```
 
----
+--
 
 [ZSH Git Cheat Sheet](https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet)
 
@@ -61,7 +61,7 @@ Configure left ⌥ to act as `+Esc` then add Escape codes for `⌥←` and `⌥�
 <img width="472" alt="word_jump_left" src="https://cloud.githubusercontent.com/assets/1173057/14946799/73a604b2-0ff6-11e6-9843-a51802a2c661.png">
 <img width="420" alt="word_jump_right" src="https://cloud.githubusercontent.com/assets/1173057/14946797/6fdfd150-0ff6-11e6-8dd7-f3e31f10eeb8.png">
 
----
+--
 
 Set working directory.
 
@@ -70,19 +70,19 @@ Set working directory.
 - `Working Directory for New Windows` → `~/code`
 - `Working Directory for New Tabs` → Reuse previous session's directory
 
----
+--
 
 General usage tip:
 
 - Store code in `~/code`. `Make Alias` on desktop so it's easy to reach via Finder.
 
----
+--
 
 Jump directly to a location in a path
 
 - `Option + Click`
 
----
+--
 
 History info
 
