@@ -43,6 +43,17 @@ mc() {
 }
 ```
 
+Set any custom exports in zshrc.
+
+```
+$ code ~/.zshrc
+export JAVA_HOME=$(/usr/libexec/java_home)
+export GRADLE_HOME="/usr/local/opt/gradle/libexec"
+export ANDROID_HOME="$HOME/Library/Android/sdk"
+export PATH="$ANDROID_HOME/tools:$PATH"
+export PATH="$ANDROID_HOME/platform-tools:$PATH"
+```
+
 --
 
 [ZSH Git Cheat Sheet](https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet)
