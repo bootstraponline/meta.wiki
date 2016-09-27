@@ -23,7 +23,7 @@
 
 --
 
-Custom alias.
+#### Custom alias
 
 Open the `Command Palette` in visual studio code then type `shell command` and click `Shell Command: Install 'code' command in PATH`
 
