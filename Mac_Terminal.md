@@ -75,3 +75,9 @@ Set working directory.
 General usage tip:
 
 - Store code in `~/code`. `Make Alias` on desktop so it's easy to reach via Finder.
+
+---
+
+Jump directly to a location in a path
+
+- `Option + Click`
