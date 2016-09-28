@@ -89,7 +89,6 @@ reloadzsh() {
 }
 ```
 
-
 ## Update Ubuntu Release
 
 [Update to Xenial](https://github.com/Microsoft/BashOnWindows/issues/482#issuecomment-228089238)
@@ -112,6 +111,11 @@ Description:    Ubuntu 16.04.1 LTS
 Release:        16.04
 Codename:       xenial
 ```
+
+## Set default user on ZSH
+
+- Hide the user@hostname by modifying `zshconfig`
+  - Add: `export DEFAULT_USER="\`whoami\`"`
 
 ## Sudo issues
 
