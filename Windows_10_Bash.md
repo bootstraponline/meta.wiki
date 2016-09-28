@@ -99,6 +99,7 @@ reloadzsh() {
 - `sudo do-release-upgrade -f DistUpgradeViewNonInteractive -d`
   - Wait a while. Ignore any errors. May have to Ctrl+C and then invoke dpkg to finish package config.
 - `echo 'yourpassword' | sudo -S dpkg --configure -a`
+  - Fixes `sudo: no tty present and no askpass program specified`
 - `sudo apt-get update; sudo apt-get upgrade -y; sudo apt-get dist-upgrade -y; sudo apt-get autoremove -y`
 
 ## Reset Ubuntu (from cmd.exe)
