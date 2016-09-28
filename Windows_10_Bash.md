@@ -115,7 +115,7 @@ Codename:       xenial
 ## Set default user on ZSH
 
 - Hide the user@hostname by modifying `zshconfig`
-  - > export DEFAULT_USER="`whoami`"
+> export DEFAULT_USER="`whoami`"
 
 ## Sudo issues
 
