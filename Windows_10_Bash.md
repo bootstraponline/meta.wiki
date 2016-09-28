@@ -133,7 +133,7 @@ due to lack of display emulation.
 
 `Error: Can't open display: (null)`
 
-- `sudo apt-get install -y xclip-y`
+- `sudo apt-get install -y xclip`
 
 ```
 $ zshcustom
