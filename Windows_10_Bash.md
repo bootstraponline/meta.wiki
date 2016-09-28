@@ -102,6 +102,17 @@ reloadzsh() {
   - Fixes `sudo: no tty present and no askpass program specified`
 - `sudo apt-get update; sudo apt-get upgrade -y; sudo apt-get dist-upgrade -y; sudo apt-get autoremove -y`
 
+## Verify Ubuntu version
+
+```
+$ lsb_release -a
+No LSB modules are available.
+Distributor ID: Ubuntu
+Description:    Ubuntu 16.04.1 LTS
+Release:        16.04
+Codename:       xenial
+```
+
 ## Sudo issues
 
 - `sudo: unable to resolve host SURFACE`
