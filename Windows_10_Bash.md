@@ -102,6 +102,12 @@ reloadzsh() {
   - Fixes `sudo: no tty present and no askpass program specified`
 - `sudo apt-get update; sudo apt-get upgrade -y; sudo apt-get dist-upgrade -y; sudo apt-get autoremove -y`
 
+## Sudo issues
+
+- `sudo: unable to resolve host SURFACE`
+  - `sudo nano /etc/hosts` 
+  - Update with `127.0.0.1 localhost SURFACE`
+
 ## Reset Ubuntu (from cmd.exe)
 
 ```
