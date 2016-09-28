@@ -126,6 +126,17 @@ Codename:       xenial
 - `sudo: no tty present and no askpass program specified`
   - Run `zshcustom` and add: `alias sudo="sudo -S"`
 
+## pbcopy / pbpaste
+
+- `sudo apt-get install -y xclip-y`
+
+```
+$ zshcustom
+alias pbcopy="xclip -selection clipboard"
+alias pbpaste="xclip -selection clipboard -o"
+$ zshreload
+```
+
 ## Reset Ubuntu (from cmd.exe)
 
 ```
