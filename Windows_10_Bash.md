@@ -128,12 +128,16 @@ Codename:       xenial
 
 ## pbcopy / pbpaste
 
+Xclip is [currently broken on Windows](https://github.com/Microsoft/BashOnWindows/issues/1069)
+due to lack of display emulation.
+
+`Error: Can't open display: (null)`
+
 - `sudo apt-get install -y xclip-y`
 
 ```
 $ zshcustom
 alias pbcopy="xclip -selection clipboard"
-alias pbpaste="xclip -selection clipboard -o"
 $ zshreload
 ```
 
