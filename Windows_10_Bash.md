@@ -79,6 +79,7 @@ git config --global core.autocrlf true
 ```
 # c loads the code directory
 alias c="/mnt/c/Users/surface/code"
+alias sudo="sudo -S"
 
 alias zshconfig="nano ~/.zshrc"
 alias zshcustom="nano ~/.oh-my-zsh/custom/custom.zsh"
@@ -99,7 +100,6 @@ reloadzsh() {
 - `sudo do-release-upgrade -f DistUpgradeViewNonInteractive -d`
   - Wait a while. Ignore any errors. May have to Ctrl+C and then invoke dpkg to finish package config.
 - `echo 'yourpassword' | sudo -S dpkg --configure -a`
-  - Fixes `sudo: no tty present and no askpass program specified`
 - `sudo apt-get update; sudo apt-get upgrade -y; sudo apt-get dist-upgrade -y; sudo apt-get autoremove -y`
 
 ## Verify Ubuntu version
@@ -118,6 +118,8 @@ Codename:       xenial
 - `sudo: unable to resolve host SURFACE`
   - `sudo nano /etc/hosts` 
   - Update with `127.0.0.1 localhost SURFACE`
+- `sudo: no tty present and no askpass program specified`
+  - Run `zshcustom` and add: `alias sudo="sudo -S"`
 
 ## Reset Ubuntu (from cmd.exe)
 
