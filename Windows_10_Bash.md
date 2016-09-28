@@ -84,7 +84,7 @@ alias sudo="sudo -S"
 alias zshconfig="nano ~/.zshrc"
 alias zshcustom="nano ~/.oh-my-zsh/custom/custom.zsh"
 
-reloadzsh() {
+zshreload() {
     source ~/.zshrc
 }
 ```
