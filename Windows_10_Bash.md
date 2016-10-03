@@ -149,6 +149,11 @@ lxrun /uninstall /full
 lxrun /install /y
 ```
 
+## Fix bundler error
+
+- `find ~/.bundle/cache -type d -exec chmod 0755 {} +`
+- https://github.com/bundler/bundler/issues/4599
+
 ## Notes
 
 - [ZSH from Source](https://gist.github.com/m45t3r/9790552). Easier to just update Ubuntu to get newer packages.
