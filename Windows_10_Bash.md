@@ -36,6 +36,12 @@ apt-add-repository -y ppa:brightbox/ruby-ng \
       zlib1g-dev
 ```
 
+Update RubyGems
+
+```
+sudo gem update --system
+```
+
 ## Install Git
 
 ```
