@@ -468,3 +468,15 @@ Add to ~/.gitconfig
 [core]
   excludesfile = ~/.gitignore
 ```
+
+--
+
+Delete all remote branches in one command.
+
+```ruby
+# ruby
+branches = `git ls-remote --heads`.split("\n").map { |b| b.split('/').last.strip}.join(' ')
+cmd = "git push origin --delete #{branches}"
+puts cmd
+`#{cmd}`
+```
