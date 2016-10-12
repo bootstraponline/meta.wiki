@@ -21,11 +21,17 @@
   - `iTerm2` → `Preferences...` → `Profiles` → `Text` → `Change Font` → `Meslo LG M DZ Regular for Powerline`
     - Make sure to uncheck `Use a different font for non-ASCII text`. If this is checked, the Git symbols won't render correctly.
 
+- Set default terminal
+  - `Login shell` should launch zsh with no changes required.
+  - If zsh isn't launched by default, change the value of `command` to `/bin/zsh`
+  
+<img src="https://cloud.githubusercontent.com/assets/1173057/19294062/88866f62-8ff7-11e6-8ecd-9d0632f6a2e5.png" width="50%" />
+
 --
 
 #### Custom alias
 
-Open the `Command Palette` in visual studio code then type `shell command` and click `Shell Command: Install 'code' command in PATH`
+Open the `Command Palette` in [visual studio code](https://code.visualstudio.com/) then type `shell command` and click `Shell Command: Install 'code' command in PATH`
 
 ```
 $ code ~/.oh-my-zsh/custom/custom.zsh
