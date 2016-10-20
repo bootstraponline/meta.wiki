@@ -6,6 +6,10 @@ Count a String value:
 
 - `=COUNTIF(A:A;"value")`
 
+Nested Count If
+
+- `=COUNTIFS(B:B, "Green", C:C, "No")`
+
 ---
 
 
