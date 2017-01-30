@@ -10,6 +10,10 @@ Nested Count If
 
 - `=COUNTIFS(B:B, "Green", C:C, "No")`
 
+Count String contains value
+
+- `=COUNTIF(A:A, "*TEST-*")`
+
 ---
 
 
