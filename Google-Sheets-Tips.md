@@ -14,6 +14,14 @@ Count String contains value
 
 - `=COUNTIF(A:A, "*TEST-*")`
 
+Escape double quotes in a link using Ruby
+
+```ruby
+escaped = link.gsub('"', '""')
+
+hyperlink("some""link""", "text")
+```
+
 ---
 
 
