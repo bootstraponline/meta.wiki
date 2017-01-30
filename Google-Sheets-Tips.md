@@ -22,6 +22,9 @@ escaped = link.gsub('"', '""')
 hyperlink("some""link""", "text")
 ```
 
+Filter from another sheet:
+- `=filter(Sheet1!A:B, isnumber(find("someText", Sheet1!B1:B)))`
+
 ---
 
 
