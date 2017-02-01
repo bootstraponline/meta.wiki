@@ -200,9 +200,9 @@ b.each_line { |l| puts 'git push origin :' + l.strip.chomp + ";\\ \n" }
 
 --
 
-Don't push to all branches by default.
+Push current branch by default (avoids need for `git push -u origin branch_name`).
 
-`git config --global push.default simple`
+`git config --global push.default current`
 
 ---
 
