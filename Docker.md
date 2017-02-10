@@ -1,3 +1,12 @@
+**List free disk space**
+- `docker system df `
+
+**Removed stopped containers, unused volumes, dangling images**
+- `docker system prune`
+
+**Remove all images**
+- `docker rmi $(docker images -q)`
+
 **Stop & Remove all containers**
 
 Use -v to delete the volume associated with the container.
