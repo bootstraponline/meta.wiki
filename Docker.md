@@ -1,3 +1,6 @@
+**Build docker-compose image**
+- `docker-compose build`
+
 **List free disk space**
 - `docker system df `
 
