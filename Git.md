@@ -1,3 +1,25 @@
+## Rewrite origin
+
+```bash
+# ~/.gitconfig
+[alias]
+ro =  !/bin/bash -c ~/ro.sh
+```
+
+```ruby
+#!/usr/bin/env ruby
+
+# ~/ro.sh
+
+repo_name = %x[git remote get-url origin].match(/\/[^\/]+.git/).to_s
+`git remote remove origin`
+`git remote add origin git@github.com:bootstraponline#{repo_name}`
+
+puts `git remote -v`
+```
+
+--
+
 Track repo's master branch as a submodule.
 
 ```bash
