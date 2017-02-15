@@ -1,3 +1,11 @@
+## Auto resolve rebase
+
+-X can be [theirs or ours](http://stackoverflow.com/questions/2945344/how-do-i-select-a-merge-strategy-for-a-git-rebase)
+
+```bash
+git rebase -s recursive -X theirs origin/master
+```
+
 ## Rewrite origin
 
 ```bash
