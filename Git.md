@@ -3,7 +3,7 @@
 -X can be [theirs or ours](http://stackoverflow.com/questions/2945344/how-do-i-select-a-merge-strategy-for-a-git-rebase)
 
 ```bash
-git rebase -s recursive -X theirs origin/master
+git rebase -s recursive -X ours origin/master
 ```
 
 ## Rewrite origin
