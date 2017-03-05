@@ -1,3 +1,4 @@
 - `brew update && brew install bitrise`
 - `bitrise plugin install --source https://github.com/bitrise-io/bitrise-workflow-editor.git`
+- `bitrise plugin update workflow-editor`
 - `bitrise :workflow-editor`
