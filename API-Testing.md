@@ -8,6 +8,7 @@
 - [rest-assured](https://github.com/jayway/rest-assured) - Java DSL for API testing
 - [vigia](https://github.com/lonelyplanet/vigia)- Ruby API Blueprint/RAML API integration testing
 - [dredd](https://github.com/apiaryio/dredd) - node.js API Blueprint API validation tool
+- [apivore](https://github.com/westfieldlabs/apivore) - Ruby API Swagger testing
 
 # Mock server
 
