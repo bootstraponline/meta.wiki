@@ -12,7 +12,7 @@
 - Update `DYLD_INSERT_LIBRARIES` environment variable in the test target scheme to `@executable_path/EarlGrey.framework/EarlGrey:@executable_path/CustomEarlGrey.framework/CustomEarlGrey`
   - `Product` → `Scheme` → `Manage Schemes...` → `Edit...` → `Test` → `Arguments` → `Environment Variables` 
 
-#### Hide keyboard
+#### [Hide keyboard](http://stackoverflow.com/a/30488326)
 
 ```swift
 UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
