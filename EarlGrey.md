@@ -38,6 +38,8 @@ $ gem update --system --no-document
 $ gem install --no-document bundler fastlane cocoapods
 ```
 
+Now manually run `rbenv init`
+
 If Ruby 2.3.3 still isn't on your path, you may try reinstalling ruby:
 
 > rbenv install 2.3.3
