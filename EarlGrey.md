@@ -17,3 +17,29 @@
 ```swift
 UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
 ```
+
+#### Install Ruby
+
+```
+$ brew update
+$ brew install rbenv
+```
+Load rbenv automatically by appending the following to `~/.bash_profile` or `~/.zshrc`
+
+```
+export PATH="$HOME/.rbenv/bin:$PATH"
+eval "$(rbenv init -)"
+
+$ source ~/.bash_profile
+$ rbenv install 2.3.3
+$ rbenv global 2.3.3
+$ echo "gem: --no-document" >> ~/.gemrc
+$ gem update --system --no-document 
+$ gem install --no-document bundler fastlane cocoapods
+```
+
+Optionally symlink `/usr/local/bin/ruby` to `~/.rbenv/shims/ruby` which ensures system Ruby points to rbenv Ruby.
+
+```
+ln -snf ~/.rbenv/shims/ruby /usr/local/bin/ruby
+```
