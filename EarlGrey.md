@@ -38,6 +38,10 @@ $ gem update --system --no-document
 $ gem install --no-document bundler fastlane cocoapods
 ```
 
+If Ruby 2.3.3 still isn't on your path, you may try reinstalling ruby:
+
+> rbenv install 2.3.3
+
 Optionally symlink `/usr/local/bin/ruby` to `~/.rbenv/shims/ruby` which ensures system Ruby points to rbenv Ruby.
 
 ```
