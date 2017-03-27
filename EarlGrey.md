@@ -29,8 +29,16 @@ Load rbenv automatically by appending the following to `~/.bash_profile` or `~/.
 ```
 export PATH="$HOME/.rbenv/bin:$PATH"
 eval "$(rbenv init -)"
+```
 
-$ source ~/.bash_profile
+Now source bash profile or zshrc:
+
+- `$ source ~/.bash_profile`
+- `$ source ~/.zshrc`
+
+and run the following commands:
+
+```bash
 $ rbenv install 2.3.3
 $ rbenv global 2.3.3
 $ echo "gem: --no-document" >> ~/.gemrc
