@@ -1,3 +1,7 @@
+#### Visual Studio mac 
+
+ - [VisualStudio mac](https://code.visualstudio.com/docs/setup/mac)
+
 #### `settings.json`
 
 `Code` → `Preferences` → `User Settings`
