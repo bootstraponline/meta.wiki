@@ -1,6 +1,8 @@
-#### Visual Studio mac 
+#### [Visual Studio mac](https://code.visualstudio.com/docs/setup/mac)
 
- - [VisualStudio mac](https://code.visualstudio.com/docs/setup/mac)
+> Open the Command Palette (Shift + Command + P)
+>
+> Shell Command: Install 'code' command in PATH
 
 #### `settings.json`
 
