@@ -4,7 +4,7 @@
 >
 > Shell Command: Install 'code' command in PATH
 
-`ln -s "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/code" /usr/local/bin/code`
+`ln -s /usr/local/bin/code "/Applications/Visual Studio Code.app/Contents/Resources/app/bin/code"`
 
 #### `settings.json`
 
