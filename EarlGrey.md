@@ -57,3 +57,8 @@ Optionally symlink `/usr/local/bin/ruby` to `~/.rbenv/shims/ruby` which ensures 
 ```
 ln -snf ~/.rbenv/shims/ruby /usr/local/bin/ruby
 ```
+
+#### react-native
+
+ - Extend `GREYInteraction` not `GREYElementInteraction` otherwise there may be weird compile errors
+ - Always use `GREYCondition::waitWithTimeout:pollInterval:` and not `GREYCondition::waitWithTimeout` otherwise the app may freeze due to the main thread getting blocked
