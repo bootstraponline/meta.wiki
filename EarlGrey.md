@@ -62,4 +62,4 @@ ln -snf ~/.rbenv/shims/ruby /usr/local/bin/ruby
 
  - Extend `GREYInteraction` not `GREYElementInteraction` otherwise there may be weird compile errors
  - Always use `GREYCondition::waitWithTimeout:pollInterval:` and not `GREYCondition::waitWithTimeout` otherwise the app may freeze due to the main thread getting blocked.
-  - scanning the hierarchy with a pollInterval of zero will prevent the main thread from doing other work.
+   - scanning the hierarchy with a `pollInterval` of zero will prevent the main thread from doing other work.
