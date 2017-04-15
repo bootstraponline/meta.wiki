@@ -6,6 +6,7 @@ Search for `Turn Windows Features On or Off` then enable `Windows Subsystem for 
 
 - `# adduser surface`
 - `# usermod -aG sudo surface`
+- `lxrun /setdefaultuser surface` - Run in `cmd.exe` after creating the user via bash
 
 ## Paths
 
@@ -94,14 +95,10 @@ git config --global core.autocrlf true
 ```
 # c loads the code directory
 alias c="/mnt/c/Users/surface/code"
-alias sudo="sudo -S"
 
 alias zshconfig="nano ~/.zshrc"
 alias zshcustom="nano ~/.oh-my-zsh/custom/custom.zsh"
-
-zshreload() {
-    source ~/.zshrc
-}
+alias zshreload=". ~/.zshrc"
 ```
 
 ## Update Ubuntu Release
