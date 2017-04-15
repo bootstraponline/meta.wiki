@@ -105,7 +105,8 @@ zshreload() {
 
 - Set update mode (normal or LTS)
   - `nano /etc/update-manager/release-upgrades`
-
+- [Start dbus](https://github.com/Microsoft/BashOnWindows/issues/1660#issuecomment-284277037) before installing apt packages
+  - `sudo service dbus start`
 - Activate interactive sudo to prevent terminal from asking for a password.
   - `sudo -i`
 - `sudo apt-get update; sudo apt-get upgrade -y; sudo apt-get dist-upgrade -y; sudo apt-get autoremove -y`
