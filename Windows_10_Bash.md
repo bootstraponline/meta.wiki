@@ -103,6 +103,9 @@ zshreload() {
 
 [Update to Xenial](https://github.com/Microsoft/BashOnWindows/issues/482#issuecomment-228089238)
 
+- Set update mode (normal or LTS)
+  - `nano /etc/update-manager/release-upgrades`
+
 - Activate interactive sudo to prevent terminal from asking for a password.
   - `sudo -i`
 - `sudo apt-get update; sudo apt-get upgrade -y; sudo apt-get dist-upgrade -y; sudo apt-get autoremove -y`
