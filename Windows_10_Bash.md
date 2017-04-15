@@ -4,7 +4,8 @@ Search for `Turn Windows Features On or Off` then enable `Windows Subsystem for 
 
 ## Add user
 
-- `sudo adduser surface`
+- `# adduser surface`
+- `# usermod -aG sudo surface`
 
 ## Paths
 
