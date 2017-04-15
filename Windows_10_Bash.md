@@ -2,6 +2,10 @@
 
 Search for `Turn Windows Features On or Off` then enable `Windows Subsystem for Linux (Beta)`
 
+## Add user
+
+- `sudo adduser surface`
+
 ## Paths
 
 Path to Bash filesystem: `%localappdata%\Lxss`
