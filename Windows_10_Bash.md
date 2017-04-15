@@ -1,3 +1,9 @@
+## Known Issues
+
+- zsh & agnoster is slow on large git repos. multiple second delay after pressing enter.
+- `Windows Search` service generates excessive activity (fix: stop via `services.msc`)
+- Windows Defender generates excessive activity (fix: temp disable real time scanning)
+
 ## Enable
 
 Search for `Turn Windows Features On or Off` then enable `Windows Subsystem for Linux (Beta)`
