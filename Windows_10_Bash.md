@@ -1,3 +1,7 @@
+## Enable
+
+Search for `Turn Windows Features On or Off` then enable `Windows Subsystem for Linux (Beta)`
+
 ## Paths
 
 Path to Bash filesystem: `%localappdata%\Lxss`
