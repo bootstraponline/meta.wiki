@@ -4,6 +4,7 @@
   - fix [agnoster bash](https://github.com/speedenator/agnoster-bash)?
   - `nano ~/.profile`
   - `. "$HOME/agnoster.bash"`
+  - same perf issues. underlying reason appears to be `git` on Bash for Windows is slow.
 - `Windows Search` service generates excessive activity (fix: stop via `services.msc`)
 - Windows Defender generates excessive activity (fix: temp disable real time scanning)
 
