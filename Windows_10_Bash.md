@@ -6,7 +6,8 @@
   - `nano ~/.profile`
   - `. "$HOME/agnoster.bash"`
   - same perf issues. underlying reason appears to be `git` on Bash for Windows is slow.
-  - [Slow bash on Windows terminal themes](https://github.com/Microsoft/BashOnWindows/issues/1305)
+  - [Slow Bash on Windows terminal themes](https://github.com/Microsoft/BashOnWindows/issues/1305)
+  - [Slow Bash on Windows file system performance](https://wpdev.uservoice.com/forums/266908-command-prompt-console-bash-on-ubuntu-on-windo/suggestions/13386252-filesystem-slow-compared-with-native-ubuntu-system)
 - `Windows Search` service generates excessive activity (fix: stop via `services.msc`)
 - Windows Defender generates excessive activity (fix: temp disable real time scanning)
 
