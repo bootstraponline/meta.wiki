@@ -1,5 +1,6 @@
 ## Known Issues
 
+- [Bash on Windows issue tracker](https://github.com/Microsoft/BashOnWindows/issues)
 - zsh & agnoster is slow on large git repos. multiple second delay after pressing enter.
   - fix [agnoster bash](https://github.com/speedenator/agnoster-bash)?
   - `nano ~/.profile`
