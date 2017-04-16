@@ -2,6 +2,8 @@
 
 - zsh & agnoster is slow on large git repos. multiple second delay after pressing enter.
   - fix [agnoster bash](https://github.com/speedenator/agnoster-bash)?
+  - `nano ~/.profile`
+  - `. "$HOME/agnoster.bash"`
 - `Windows Search` service generates excessive activity (fix: stop via `services.msc`)
 - Windows Defender generates excessive activity (fix: temp disable real time scanning)
 
