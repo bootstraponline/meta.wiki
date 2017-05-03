@@ -64,8 +64,9 @@ Shows all values of B where column A is TRUE.
 
 ## Counting dates
 
+Easy way to fix is to select the dates, `Format` → `Number` → `Plain text`
 
-A | B
+   A | B
   ---|---
 Date | Text
 Thu Dec 3, 2015 | Thu Dec 3, 2015
