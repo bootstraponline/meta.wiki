@@ -59,3 +59,18 @@ FALSE | B
 - `=filter(B1:B, A1:A=TRUE)`
 
 Shows all values of B where column A is TRUE.
+
+---
+
+## Counting dates
+
+
+A | B
+  ---|---
+Date | Text
+Thu Dec 3, 2015 | Thu Dec 3, 2015
+
+- `=COUNTIF(A:A, "*Thu*")` returns 0 because text matching doesn't work on dates
+- Create a new column with the date as text
+  - `=ARRAYFORMULA(IF(ISBLANK(A:A), "", TEXT(A:A, "ddd mmm d, yyy")))`
+- Now `=COUNTIF(B:B, "*Thu*")` returns 1.
