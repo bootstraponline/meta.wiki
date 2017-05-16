@@ -1,6 +1,7 @@
 ## Delete all branches except master
 
 > git checkout master
+>
 > git branch | grep -v \* | xargs git branch -D
 
 ## Auto resolve rebase
