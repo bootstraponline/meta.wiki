@@ -1,3 +1,8 @@
+## Delete all branches except master
+
+> git checkout master
+> git branch | grep -v \* | xargs git branch -D
+
 ## Auto resolve rebase
 
 -X can be [theirs or ours](http://stackoverflow.com/questions/2945344/how-do-i-select-a-merge-strategy-for-a-git-rebase)
