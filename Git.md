@@ -1,6 +1,8 @@
 ## No context diff
 
-> git diff -U0 --color-words
+No context with leading +/- removed.
+
+> git diff -U0 --color-words --no-color > diff.txt
 
 ## Delete all branches except master
 
