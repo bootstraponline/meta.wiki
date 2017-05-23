@@ -1,3 +1,7 @@
+## No context diff
+
+> git diff -U0 --color-words
+
 ## Delete all branches except master
 
 > git checkout master
