@@ -27,6 +27,18 @@ Filter from another sheet:
 
 ---
 
+List rows not equal to "x"
+
+- `=FILTER(A:H, H:H <> "x")`
+
+```
+A, B, C, D, E, F, G, H
+0, 0, 0, 0, 0, 0, 0, x
+0, 0, 0, 0, 0, 0, 0, ok
+```
+
+---
+
 
 List if the website is included.
 
