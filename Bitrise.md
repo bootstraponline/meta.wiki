@@ -1,5 +1,9 @@
-- `brew update && brew install bitrise`
-- `bitrise setup`
-- `bitrise plugin install --source https://github.com/bitrise-io/bitrise-workflow-editor.git`
-- `bitrise plugin update workflow-editor`
+Install `bitrise CLI`
+
+- `brew update; brew install bitrise; brew upgrade bitrise`
+- `bitrise setup --full --clean`
+
+
+Run the `workflow editor`
+
 - `bitrise :workflow-editor`
