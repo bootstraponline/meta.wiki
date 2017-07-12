@@ -11,6 +11,11 @@
 
 - `bitrise :step create`
 
+## Go deps management
+
+- `go get github.com/tools/godep`
+- `godep save`
+
 ## Go environment management
 
 [gows](https://github.com/bitrise-tools/gows) is used by bitrise to manage the go environment.
