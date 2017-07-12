@@ -10,3 +10,17 @@
 ## Create a new step
 
 - `bitrise :step create`
+
+## Go environment management
+
+[gows](https://github.com/bitrise-tools/gows) is used by bitrise to manage the go environment.
+
+- `go get -u github.com/bitrise-tools/gows`
+
+```
+export GOPATH="$HOME/go"
+export PATH="$PATH:$GOPATH/bin"
+```
+
+- `gows -version`
+- `gows init`
