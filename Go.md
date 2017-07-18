@@ -1,3 +1,9 @@
+## Code format, lint, and errcheck
+
+- `go fmt`
+- [golint](https://github.com/golang/lint)
+- [errcheck](https://github.com/kisielk/errcheck)
+
 ## Mocks & Testing
 
 - [testify](https://github.com/stretchr/testify)
