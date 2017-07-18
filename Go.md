@@ -2,9 +2,13 @@
 
 - `go fmt` formats the code
 - [golint](https://github.com/golang/lint) identifies lint issues
+  - `go get -u github.com/golang/lint/golint`
 - [errcheck](https://github.com/kisielk/errcheck) identifies unchecked errors
-- `honnef.co/go/tools/cmd/unused` identifies unused code
-- `honnef.co/go/tools/cmd/gosimple` identifies code that can be simplified
+  - `go get -u github.com/kisielk/errcheck`
+- `unused`
+  - `go get -u honnef.co/go/tools/cmd/unused`
+- `gosimple`
+  - `go get -u honnef.co/go/tools/cmd/gosimple`
 
 ## Mocks & Testing
 
