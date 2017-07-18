@@ -1,8 +1,10 @@
-## Code format, lint, and errcheck
+## Code quality
 
-- `go fmt`
-- [golint](https://github.com/golang/lint)
-- [errcheck](https://github.com/kisielk/errcheck)
+- `go fmt` formats the code
+- [golint](https://github.com/golang/lint) identifies lint issues
+- [errcheck](https://github.com/kisielk/errcheck) identifies unchecked errors
+- `honnef.co/go/tools/cmd/unused` identifies unused code
+- `honnef.co/go/tools/cmd/gosimple` identifies code that can be simplified
 
 ## Mocks & Testing
 
