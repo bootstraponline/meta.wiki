@@ -5,6 +5,7 @@
 
 ## Java 8
 
+- `brew cask uninstall java`
 - `brew cask install caskroom/versions/java8`
 
 ## Java 9
