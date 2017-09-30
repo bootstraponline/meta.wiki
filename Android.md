@@ -1,5 +1,5 @@
-                 nexus | build | bootloader | TWRP | Tethering
-                 :---: | :---: | :--------: | :--: | :-------:
+nexus | build | bootloader | TWRP | Tethering
+:---: | :---: | :--------: | :--: | :-------:
 [Nexus 7 \[2012\] (Wi-Fi)](https://developers.google.com/android/nexus/images#nakasi) | nakasi | grouper | [recovery](http://techerrata.com/browse/twrp2/grouper) | no
 [Nexus 7 \[2013\] (Wi-Fi)](https://developers.google.com/android/nexus/images#razor) | razor  | flo     | [recovery](http://techerrata.com/browse/twrp2/flo) | [yes](https://support.google.com/nexus/answer/2812516?hl=en)
 
@@ -7,17 +7,18 @@
 
 
 ---
+
 - `adb reboot-bootloader`
 - `./flash-all.sh` and wait for `finished. total time: 166.987s`
 
---
+---
 
 - `adb shell pm list packages -3 selendroid`
 - `adb shell am instrument -e main_activity`
 - `adb shell am force-stop my.pkg`
 - `adb shell pm list instrumentation`
 
---
+---
 
 # Install sudo access
 
