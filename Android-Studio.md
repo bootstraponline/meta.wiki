@@ -5,8 +5,8 @@
 
 ## Java 8
 
-- brew cask install caskroom/versions/java8
+- `brew cask install caskroom/versions/java8`
 
 ## Java 9
 
-brew cask install java
+- `brew cask install java`
