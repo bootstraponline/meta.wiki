@@ -1,3 +1,13 @@
+## Remove sensitive data
+
+- Delete the repo from github
+- `git branch --all` List all branches.
+- `git branch -rD origin/pactPOCJava` Remove branches containing the commits
+- `git reflog expire --expire=now --all`
+- `git gc --prune=now`
+- `git log 48ca973d2c421184de5730fb1b60e9b5fdfc7d8a` Ensure bad commit is gone
+- https://help.github.com/articles/removing-sensitive-data-from-a-repository/
+
 ## No context diff
 
 No context with leading +/- removed.
