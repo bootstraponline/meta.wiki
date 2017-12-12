@@ -58,7 +58,31 @@ export GRADLE_HOME="/usr/local/opt/gradle/libexec"
 export ANDROID_HOME="$HOME/Library/Android/sdk"
 export PATH="$ANDROID_HOME/tools:$PATH"
 export PATH="$ANDROID_HOME/platform-tools:$PATH"
+
+export PATH="/usr/local/bin:$PATH"
+export PATH="/usr/local/sbin:$PATH"
+export GOPATH="$HOME/go"
+export PATH="$PATH:$GOPATH/bin"
+
+export PATH="$PATH:`yarn global bin`"
+export PATH="$HOME/bin:$PATH"
+export PATH="$HOME/Library/Android/sdk/tools:$PATH"
+export PATH="$HOME/Library/Android/sdk/platform-tools:$PATH"
+export ANDROID_HOME="$HOME/Library/Android/sdk"
+export GRADLE_OPTS="-Dorg.gradle.daemon=true"
+export GRADLE_HOME="/usr/local/opt/gradle/libexec"
+
+export PATH="$ANDROID_HOME/build-tools/23.0.2:$PATH"
+export PATH="$ANDROID_HOME/tools/bin:$PATH"
+
+export JAVA_HOME=$(/usr/libexec/java_home)
 ```
+
+```
+brew tap caskroom/versions
+brew cask install java8
+```
+
 
 --
 
