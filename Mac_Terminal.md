@@ -81,6 +81,14 @@ brew tap caskroom/versions
 brew cask install java8
 ```
 
+# Install Ruby with brew
+
+```
+brew install Ruby
+gem update --system --no-document
+gem install --no-document bundler fastlane cocoapods
+```
+
 --
 
 [ZSH Git Cheat Sheet](https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet)
