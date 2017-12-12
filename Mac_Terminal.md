@@ -84,7 +84,7 @@ brew cask install java8
 # Install Ruby with brew
 
 ```
-brew install Ruby
+brew install ruby
 gem update --system --no-document
 gem install --no-document bundler fastlane cocoapods
 ```
