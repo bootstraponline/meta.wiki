@@ -1,3 +1,7 @@
+## Use visual studio code as default editor
+
+- `git config --global core.editor "code --wait"`
+
 ## Remove sensitive data
 
 - Delete the repo from github
