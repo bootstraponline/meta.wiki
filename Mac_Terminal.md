@@ -81,6 +81,10 @@ brew tap caskroom/versions
 brew cask install java8
 ```
 
+macOS CI servers may require a symlink
+
+`sudo ln -sf $(/usr/libexec/java_home)/bin/java /usr/bin/java`
+
 # Install Ruby with brew
 
 ```
