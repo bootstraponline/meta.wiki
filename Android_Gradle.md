@@ -7,3 +7,10 @@
 - Update gradle wrapper
   - Run in parent of `gradle` folder
   - `gradle wrapper --distribution-type all`
+
+- `build.gradle
+```gradle
+wrapper {
+    distributionType = Wrapper.DistributionType.ALL
+}
+```
