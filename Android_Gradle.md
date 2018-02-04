@@ -8,7 +8,7 @@
   - Run in parent of `gradle` folder
   - `gradle wrapper --distribution-type all`
 
-- `build.gradle
+- `build.gradle`
 ```gradle
 wrapper {
     distributionType = Wrapper.DistributionType.ALL
