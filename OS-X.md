@@ -5,6 +5,10 @@ Remove all packages
 - `brew remove --force $(brew list) --ignore-dependencies`
 - `brew cleanup`
 
+Useful packages
+
+- `brew install rbenv git git-lfs gradle node`
+
 --
 
 Install the latest 1.9.3 patch release.
