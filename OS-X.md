@@ -1,3 +1,12 @@
+## Homebrew
+
+Remove all packages
+
+- `brew remove --force $(brew list) --ignore-dependencies`
+- `brew cleanup`
+
+--
+
 Install the latest 1.9.3 patch release.
 
 `CC=/usr/bin/gcc-4.2 rvm install 1.9.3  --without-tcl --without-tk`
