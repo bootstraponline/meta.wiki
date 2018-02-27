@@ -7,7 +7,7 @@ Remove all packages
 
 Useful packages
 
-- `brew install rbenv git git-lfs gradle node gmp`
+- `brew install rbenv git git-lfs gradle node gmp yarn`
   - gmp is required for Ruby
 
 --
