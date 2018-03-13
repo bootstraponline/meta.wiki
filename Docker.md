@@ -1,7 +1,5 @@
 **Note:** Bitrise Docker [isn't Docker for Mac compatible.](https://github.com/bitrise-docker/bitrise-base/issues/77#issuecomment-279002073)
 
--
-
 **Build docker-compose image**
 - `docker-compose build`
 
