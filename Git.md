@@ -4,6 +4,8 @@
 
 ## LFS remove individual files
 
+Removing files is a pain. It's better to have a white list of only the important large files, instead of globbing entire directories.
+
 ```
 $ git lfs uninstall
 $ code ~/.gitattributes and remove tracking rules
