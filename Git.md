@@ -6,6 +6,8 @@
 
 Removing files is a pain. It's better to have a white list of only the important large files, instead of globbing entire directories.
 
+- https://github.com/git-lfs/git-lfs/issues/957
+
 ```
 $ git lfs uninstall
 $ code ~/.gitattributes and remove tracking rules
