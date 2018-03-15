@@ -2,6 +2,19 @@
 
 - `git config --global core.editor "code --wait"`
 
+## LFS remove individual files
+
+```
+$ git lfs uninstall
+$ code ~/.gitattributes and remove tracking rules
+$ git lfs ls-files
+98420079ff * path/to/some.jar
+
+$ touch path/to/some.jar
+$ git commit -am "Removed files from git LFS tracking"
+$ git lfs install
+```
+
 ## Remove sensitive data
 
 - Delete the repo from github
