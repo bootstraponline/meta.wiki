@@ -2,6 +2,22 @@
 
 - `git config --global core.editor "code --wait"`
 
+## LFS uninstall
+
+Uninstall LFS on select CI jobs to reduce the bandwidth overhead associated with a monorepo workflow. Every git clone doesn't need all LFS files.
+
+```yaml
+   - script:
+        inputs:
+        - content: |
+            #!/usr/bin/env bash
+            set -e
+
+            echo "" > `which git-lfs`
+            echo "Git LFS disabled"
+        title: Disable Git LFS
+```
+
 ## LFS remove individual files
 
 Removing files is a pain. It's better to have a white list of only the important large files, instead of globbing entire directories.
