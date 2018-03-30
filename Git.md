@@ -55,7 +55,7 @@ No context with leading +/- removed.
 
 > git checkout master
 >
-> git branch | grep -v \* | xargs git branch -D
+> git --no-pager branch | grep -v \* | xargs git branch -D
 
 ## Auto resolve rebase
 
