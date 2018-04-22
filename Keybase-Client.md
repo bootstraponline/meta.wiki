@@ -2,13 +2,14 @@
 
 ## Building on macOS with brew installed git
 
+Must use `-tags production` or keybase will run in dev mode and expect a local server to be running.
 
 ```bash
 $ brew update; brew install go
 $ go get github.com/keybase/client/go/keybase
 $ cd ~/go/src/github.com/keybase/client/go/keybase
 $ git checkout maxtaco/login-onetime
-$ go install github.com/keybase/client/go/keybase
+$ go install -tags production github.com/keybase/client/go/keybase
 
 # Exit keybase if already running
 
