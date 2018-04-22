@@ -31,7 +31,7 @@ github.com/keybase/client/go/vendor/github.com/keybase/go-framed-msgpack-rpc/rpc
 Download [official tarball](https://golang.org/dl/).
 
 ```
-# nano ~/.bashrc
+$ nano ~/.bashrc
 export GOPATH=$HOME/Desktop/golang
 export GOROOT=$HOME/Desktop/go
 export PATH=$GOROOT/bin:$PATH
