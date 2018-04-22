@@ -28,6 +28,8 @@ github.com/keybase/client/go/vendor/github.com/keybase/go-framed-msgpack-rpc/rpc
 
 ## Building on Linux from custom location git
 
+- `/usr/bin/git-remote-keybase` is required for encrypted git
+
 Download [official tarball](https://golang.org/dl/).
 
 ```
