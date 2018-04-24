@@ -35,3 +35,14 @@ export PATH="$PATH:$GOPATH/bin"
 
 - `gows -version`
 - `gows init`
+
+---
+
+## Run only on build failure
+
+
+```yaml
+  - slack:
+        is_always_run: true
+        run_if: ".IsBuildFailed"
+```
