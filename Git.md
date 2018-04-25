@@ -2,6 +2,10 @@
 
 - `git config --global core.editor "code --wait"`
 
+## Disable paging on git branch
+
+- `git config --global pager.branch cat`
+
 ## LFS uninstall
 
 Uninstall LFS on select CI jobs to reduce the bandwidth overhead associated with a monorepo workflow. Every git clone doesn't need all LFS files.
