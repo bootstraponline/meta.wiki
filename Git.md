@@ -1,3 +1,9 @@
+## Count commits ahead of master
+
+- `git rev-list --left-right --count master...dockerfile`
+- `0	14` - means 0 commits behind, 14 commits ahead of master.
+- https://stackoverflow.com/a/27940027
+
 ## Use visual studio code as default editor
 
 - `git config --global core.editor "code --wait"`
