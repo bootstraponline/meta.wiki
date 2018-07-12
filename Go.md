@@ -1,3 +1,8 @@
+## Install & uninstall
+
+- `go get -u github.com/GoogleCloudPlatform/docker-credential-gcr`
+- `go clean -i -n github.com/GoogleCloudPlatform/docker-credential-gcr`
+
 ## Code quality
 
 - `go fmt` formats the code
