@@ -7,6 +7,7 @@
 ## Debug Linux build issues
 
 - `docker pull quay.io/bitriseio/android-ndk:latest`
+  - `docker run -it quay.io/bitriseio/android-ndk:latest /bin/bash`
 - https://hub.docker.com/r/bitriseio/android-ndk/
 - https://github.com/bitrise-docker/android-ndk
 - https://github.com/bitrise-docker/android
