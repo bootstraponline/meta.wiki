@@ -6,9 +6,9 @@
 
 ## Debug Linux build issues
 
-- `docker pull bitriseio/docker-android`
-  - https://hub.docker.com/r/bitriseio/docker-android/
+- `docker pull quay.io/bitriseio/android-ndk:latest`
 - https://github.com/bitrise-docker/android
+
 
 ## Install `bitrise CLI`
 
