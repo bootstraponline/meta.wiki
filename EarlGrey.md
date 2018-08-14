@@ -12,6 +12,13 @@
 - Update `DYLD_INSERT_LIBRARIES` environment variable in the test target scheme to `@executable_path/EarlGrey.framework/EarlGrey:@executable_path/CustomEarlGrey.framework/CustomEarlGrey`
   - `Product` → `Scheme` → `Manage Schemes...` → `Edit...` → `Test` → `Arguments` → `Environment Variables` 
 
+#### EarlGrey build config notes
+
+- `DYLIB_INSTALL_NAME_BASE` `@rpath` not `@executable_path`
+- `LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";` not `$(PROJECT_DIR)/../Pods/Pods/EarlGrey/EarlGrey`
+- `IPHONEOS_DEPLOYMENT_TARGET` set to 11.2 or below for Firebase Test Lab
+- `FRAMEWORK_SEARCH_PATHS` must include dir that contains the EarlGrey framework
+
 #### [Hide keyboard](http://stackoverflow.com/a/30488326)
 
 ```swift
