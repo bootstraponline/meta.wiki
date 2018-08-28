@@ -1,3 +1,8 @@
+## Android debugging
+
+- `docker pull docker pull bitriseio/docker-android`
+- `docker run -it bitriseio/docker-android /bin/bash`
+
 ## iOS code signing
 
 - Delete local provisioning profiles `~/Library/MobileDevice/Provisioning\ Profiles`
