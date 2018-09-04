@@ -1,3 +1,7 @@
+## Count lines of code
+
+- `git ls-files | grep -i "test_runner/*" | xargs wc -l`
+
 ## Count commits ahead of master
 
 - `git rev-list --left-right --count master...dockerfile`
