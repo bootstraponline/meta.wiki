@@ -1,3 +1,9 @@
+# Gradle
+
+- `gradle check test --tests "*AndroidRunCommandTest*"`
+- `gradle check test --tests "ftl.cli.firebase.test.android.*"`
+- `open build/reports/jacoco/test/html/index.html`
+
 # Android Gradle
 
 - [Android Gradle build plugin](https://bintray.com/android/android-tools/com.android.tools.build.gradle/view)
