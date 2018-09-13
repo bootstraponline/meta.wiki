@@ -1,6 +1,6 @@
 ## Android debugging
 
-- `docker pull docker pull bitriseio/docker-android`
+- `docker pull bitriseio/docker-android`
 - `docker run -it bitriseio/docker-android /bin/bash`
 
 ## iOS code signing
