@@ -4,6 +4,18 @@
 - `gradle check test --tests "ftl.cli.firebase.test.android.*"`
 - `open build/reports/jacoco/test/html/index.html`
 
+# Gradle Kotlin DSL
+
+Show stdout in tests.
+
+```kotlin
+tasks {
+    "test"(Test::class) {
+            testLogging { showStandardStreams = true }
+     }
+}
+```
+
 # Android Gradle
 
 - [Android Gradle build plugin](https://bintray.com/android/android-tools/com.android.tools.build.gradle/view)
