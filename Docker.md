@@ -1,5 +1,9 @@
 **Note:** Bitrise Docker [isn't Docker for Mac compatible.](https://github.com/bitrise-docker/bitrise-base/issues/77#issuecomment-279002073)
 
+**Reclaim space**
+- `ls -lah ~/Library/Containers/com.docker.docker/Data/com.docker.driver.amd64-linux/Docker.qcow2`
+- Delete that file to reclaim space. Note all docker images/containers will be purged.
+
 **Build docker-compose image**
 - `docker-compose build`
 
