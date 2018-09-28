@@ -1,3 +1,8 @@
+## Troubleshoot Git LFS
+
+- `o ~/.gitconfig` look under `[lfs]`
+- Review output of `git lfs env` 
+
 ## Count lines of code
 
 - `git ls-files | grep -i "test_runner/*" | xargs wc -l`
