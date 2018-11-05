@@ -1,3 +1,3 @@
 - https://coggle.it/ - mind maps
 - https://www.lucidchart.com - flow charts
-
+- https://www.mindmeister.com - great org chart template
