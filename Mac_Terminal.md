@@ -7,6 +7,8 @@
   - `iTerm2` → `Preferences...` → `Profiles` → `Colors` → `Color Presets...` → `Import`
   - After importing, manually select `Solarized Dark` from the drop down list.
 
+- Instead of ZSH, alternatively use [agnoster on bash.](https://github.com/speedenator/agnoster-bash)
+
 - Install [Oh My ZSH](https://github.com/robbyrussell/oh-my-zsh)
   - `sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"`
 
