@@ -98,6 +98,14 @@ gem update --system --no-document
 gem install --no-document bundler fastlane cocoapods
 ```
 
+Skip documentation on gem install
+
+Open `~/.gemrc` and add
+
+```
+gem: --no-document
+```
+
 --
 
 [ZSH Git Cheat Sheet](https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet)
