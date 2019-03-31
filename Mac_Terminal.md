@@ -21,11 +21,8 @@ git clone https://github.com/speedenator/agnoster-bash.git .bash/themes/agnoster
 
 code ~/.bash_profile
 
-export THEME=$HOME/.bash/themes/agnoster-bash/agnoster.bash
-if [[ -f $THEME ]]; then
-    export DEFAULT_USER=`whoami`
-    source $THEME
-fi
+. $HOME/.bash/themes/agnoster-bash/agnoster.bash
+export DEFAULT_USER=`whoami`
 ```
 
 --
@@ -36,7 +33,29 @@ Open the `Command Palette` in [visual studio code](https://code.visualstudio.com
 
 ```
 $ code ~/.bash_profile
-...
+eval "$(hub alias -s)"
+
+function reload() {
+  . ~/.bash_profile
+}
+
+function config() {
+  code ~/.bash_profile
+}
+
+export DEFAULT_USER=`whoami`
+. ~/agnoster.bash
+
+alias c="cd $HOME/code"
+alias o="code --reuse-window"
+alias config="o \"$HOME/.bash_profile\""
+alias dd="rm -rf \"$HOME/Library/Developer/Xcode/DerivedData\""
+alias ddo="open \"$HOME/Library/Developer/Xcode/DerivedData\""
+
+mc() {
+  mkdir "$@"
+  cd "$@"
+}
 ```
 
 Set any custom exports.
