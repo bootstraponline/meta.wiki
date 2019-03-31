@@ -17,11 +17,12 @@
 ```
 cd $HOME
 mkdir -p .bash/themes/agnoster-bash
-git clone https://github.com/speedenator/agnoster-bash.git .bash/themes/agnoster-bash
+git clone https://github.com/speedenator/agnoster-bash.git
+cp agnoster-bash/agnoster.bash ~/agnoster.bash
 
 code ~/.bash_profile
 
-. $HOME/.bash/themes/agnoster-bash/agnoster.bash
+. ./agnoster.bash
 export DEFAULT_USER=`whoami`
 ```
 
@@ -33,6 +34,9 @@ Open the `Command Palette` in [visual studio code](https://code.visualstudio.com
 
 ```
 $ code ~/.bash_profile
+export DEFAULT_USER=`whoami`
+. ~/agnoster.bash
+
 eval "$(hub alias -s)"
 
 function reload() {
@@ -42,9 +46,6 @@ function reload() {
 function config() {
   code ~/.bash_profile
 }
-
-export DEFAULT_USER=`whoami`
-. ~/agnoster.bash
 
 alias c="cd $HOME/code"
 alias o="code --reuse-window"
