@@ -3,7 +3,7 @@
 - Install [iTerm2 stable](http://iterm2.com/downloads.html)
 
 - Install [solarized dark](http://ethanschoonover.com/solarized) iTerm colors.
-  - `wget https://raw.github.com/altercation/solarized/master/iterm2-colors-solarized/Solarized%20Dark.itermcolors`
+  - `curl https://raw.github.com/altercation/solarized/master/iterm2-colors-solarized/Solarized%20Dark.itermcolors -o Solarized_Dark.itermcolors`
   - `iTerm2` → `Preferences...` → `Profiles` → `Colors` → `Color Presets...` → `Import`
   - After importing, manually select `Solarized Dark` from the drop down list.
 
