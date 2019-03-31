@@ -1,21 +1,9 @@
 # iTerm2 & ZSH on Mac
 
+- Install [Visual Studio Code](https://code.visualstudio.com/)
 - Install [iTerm2 stable](http://iterm2.com/downloads.html)
-
-- Install [solarized dark](http://ethanschoonover.com/solarized) iTerm colors.
-  - `curl https://raw.github.com/altercation/solarized/master/iterm2-colors-solarized/Solarized%20Dark.itermcolors -o Solarized_Dark.itermcolors`
-  - `iTerm2` → `Preferences...` → `Profiles` → `Colors` → `Color Presets...` → `Import`
+- `iTerm2` → `Preferences...` → `Profiles` → `Colors` → `Color Presets...` → `Import`
   - After importing, manually select `Solarized Dark` from the drop down list.
-
-- Instead of ZSH, alternatively use [agnoster on bash.](https://github.com/speedenator/agnoster-bash)
-
-- Install [Oh My ZSH](https://github.com/robbyrussell/oh-my-zsh)
-  - `sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"`
-
-- Edit `~/.zshrc` and update:
-  - `ZSH_THEME="agnoster"`
-  - `DEFAULT_USER="your_username"`
-  - `plugins=(git)`
 
 - Install powerline font
   - `git clone https://github.com/powerline/fonts.git`
@@ -23,11 +11,22 @@
   - `iTerm2` → `Preferences...` → `Profiles` → `Text` → `Change Font` → `Meslo LG M DZ Regular for Powerline`
     - Make sure to uncheck `Use a different font for non-ASCII text`. If this is checked, the Git symbols won't render correctly.
 
-- Set default terminal
-  - `Login shell` should launch zsh with no changes required.
-  - If zsh isn't launched by default, change the value of `command` to `/bin/zsh`
-  
 <img src="https://cloud.githubusercontent.com/assets/1173057/19294062/88866f62-8ff7-11e6-8ecd-9d0632f6a2e5.png" width="50%" />
+- Install [Agnoster on bash.](https://github.com/speedenator/agnoster-bash)
+
+```
+cd $HOME
+mkdir -p .bash/themes/agnoster-bash
+git clone https://github.com/speedenator/agnoster-bash.git .bash/themes/agnoster-bash
+
+code ~/.bash_profile
+
+export THEME=$HOME/.bash/themes/agnoster-bash/agnoster.bash
+if [[ -f $THEME ]]; then
+    export DEFAULT_USER=`whoami`
+    source $THEME
+fi
+```
 
 --
 
@@ -36,25 +35,14 @@
 Open the `Command Palette` in [visual studio code](https://code.visualstudio.com/) then type `shell command` and click `Shell Command: Install 'code' command in PATH`
 
 ```
-$ code ~/.oh-my-zsh/custom/custom.zsh
-alias c="$HOME/code"
-alias o="code --disable-extensions --reuse-window"
-alias zshconfig="o \"$HOME/.zshrc\""
-alias zshcustom="o \"$HOME/.oh-my-zsh/custom/custom.zsh\""
-alias zshreload=". ~/.zshrc"
-alias dd="rm -rf \"$HOME/Library/Developer/Xcode/DerivedData\""
-alias ddo="open \"$HOME/Library/Developer/Xcode/DerivedData\""
-
-mc() {
-  mkdir "$@"
-  cd "$@"
-}
+$ code ~/.bash_profile
+...
 ```
 
-Set any custom exports in zshrc.
+Set any custom exports.
 
 ```
-$ code ~/.zshrc
+$ code ~/.bash_rpfile
 # Add brew bins to PATH
 export PATH="/usr/local/bin:$PATH"
 export PATH="/usr/local/sbin:$PATH"
