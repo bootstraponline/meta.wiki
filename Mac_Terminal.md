@@ -2,6 +2,8 @@
 
 - Install [Visual Studio Code](https://code.visualstudio.com/)
 - Install [homebrew](https://brew.sh/)
+  - `brew tap caskroom/versions`
+  - `brew cask install java8`
   - `brew install git hub ruby gradle`
 - Install [iTerm2 stable](http://iterm2.com/downloads.html)
 - `iTerm2` → `Preferences...` → `Profiles` → `Colors` → `Color Presets...` → `Import`
