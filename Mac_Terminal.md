@@ -1,6 +1,8 @@
 # iTerm2 & ZSH on Mac
 
 - Install [Visual Studio Code](https://code.visualstudio.com/)
+- Install [homebrew](https://brew.sh/)
+  - `brew install git hub ruby gradle`
 - Install [iTerm2 stable](http://iterm2.com/downloads.html)
 - `iTerm2` → `Preferences...` → `Profiles` → `Colors` → `Color Presets...` → `Import`
   - After importing, manually select `Solarized Dark` from the drop down list.
