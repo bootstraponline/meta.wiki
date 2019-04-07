@@ -1,2 +1,5 @@
 - https://github.com/android/android-test
 - https://github.com/google/EarlGrey
+- https://dl.google.com/dl/android/maven2/index.html
+  - https://dl.google.com/dl/android/maven2/androidx/test/uiautomator/uiautomator/2.2.0/uiautomator-2.2.0-sources.jar
+  - https://github.com/bootstraponline/m2repository_com_android_support_test
