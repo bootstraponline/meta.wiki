@@ -1,0 +1,2 @@
+- https://github.com/android/android-test
+- https://github.com/google/EarlGrey
