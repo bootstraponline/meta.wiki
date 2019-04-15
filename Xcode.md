@@ -1,4 +1,10 @@
-Remove annoying templates.
+#### Toggle active versions
+
+- `sudo xcode-select -switch /Applications/Xcode.app/`
+- `sudo xcode-select -switch /Applications/Xcode_10.1.app/Contents/Developer`
+- `xcode-select -p`
+
+#### Remove annoying templates.
 
 
 ```
