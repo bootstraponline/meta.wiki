@@ -5,6 +5,10 @@
 - Preferences | Appearance & Behavior | Appearance, set `Theme` to `Darcula` and check `Use dark window headers`
 - Preferences | Languages & Frameworks | Flutter, check `Format code on save` and `Perform hot reload on save`
 
+# Hide debug banner
+
+- Flutter Inspector | More Actions click `Hide Debug Mode Banner`
+
 # Path setup
 
 ~/.bash_profile
