@@ -34,4 +34,38 @@ Use emulator on API 28. Q image is currently broken.
 
 # Hot reload requires app class
 
+```kotlin
+// will hot reload
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: Center(
+        child: Text("hello 2"),
+      ),
+    );
+  }
+}
+```
+
+```kotlin
+// will not hot reload (main not re-executed)
+import 'package:flutter/material.dart';
+
+void main() {
+  runApp(
+    MaterialApp(
+      home: Center(
+        child: Text("hello"),
+      ),
+    ),
+  );
+}
+```
+
 - https://flutter.dev/docs/development/tools/hot-reload#recent-ui-change-is-excluded
