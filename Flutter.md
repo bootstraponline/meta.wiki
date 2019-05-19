@@ -31,3 +31,7 @@ Flutter web requires changing imports. Not compatible with published packages.
 > Error connecting to the service protocol: HttpException: Connection closed before full header was received, uri = http://127.0.0.1:49400/dU8Teio-2x8=/ws
 
 Use emulator on API 28. Q image is currently broken.
+
+# Hot reload requires app class
+
+- https://flutter.dev/docs/development/tools/hot-reload#recent-ui-change-is-excluded
