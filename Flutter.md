@@ -1,3 +1,10 @@
+# IDE config
+
+- Preferences | Editor | General | Appearance, check `Show closing labels in Dart source code`
+- Preferences | Editor | Font, set `Size` to 18
+- Preferences | Appearance & Behavior | Appearance, set `Theme` to `Darcula` and check `Use dark window headers`
+- Preferences | Languages & Frameworks | Flutter, check `Format code on save` and `Perform hot reload on save`
+
 # Path setup
 
 ~/.bash_profile
@@ -14,3 +21,13 @@ export PATH="$PATH:$HOME/flutter/bin/cache/dart-sdk/bin"
 Flutter web requires changing imports. Not compatible with published packages.
 
 - https://github.com/flutter/flutter_web/blob/master/docs/migration_guide.md
+
+# Channels
+
+- `flutter channel`
+
+# Emulator
+
+> Error connecting to the service protocol: HttpException: Connection closed before full header was received, uri = http://127.0.0.1:49400/dU8Teio-2x8=/ws
+
+Use emulator on API 28. Q image is currently broken.
