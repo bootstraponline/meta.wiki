@@ -5,6 +5,13 @@
 - Preferences | Appearance & Behavior | Appearance, set `Theme` to `Darcula` and check `Use dark window headers`
 - Preferences | Languages & Frameworks | Flutter, check `Format code on save` and `Perform hot reload on save`
 
+# IDE shortcuts
+
+- Ctrl + J - quick docs
+- Option + Enter - wrap with widget
+
+- https://medium.com/coding-with-flutter/flutter-my-favourite-keyboard-shortcuts-63f6474afc8c
+
 # Hide debug banner
 
 - Flutter Inspector | More Actions click `Hide Debug Mode Banner`
