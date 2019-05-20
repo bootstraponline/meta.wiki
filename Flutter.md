@@ -73,3 +73,8 @@ void main() {
 ```
 
 - https://flutter.dev/docs/development/tools/hot-reload#recent-ui-change-is-excluded
+
+# App icon generation
+
+- https://appicon.co/
+  - Select `Android` and `iPhone`
