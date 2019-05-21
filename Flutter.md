@@ -4,6 +4,7 @@
 - Preferences | Editor | Font, set `Size` to 18
 - Preferences | Appearance & Behavior | Appearance, set `Theme` to `Darcula` and check `Use dark window headers`
 - Preferences | Languages & Frameworks | Flutter, check `Format code on save` and `Perform hot reload on save`
+- Preferences | Languages & Frameworks | Flutter, uncheck `Hide closing labels in Dart source code when UI guides are on`
 
 # IDE shortcuts
 
