@@ -10,6 +10,8 @@ afterEvaluate {
 }
 ```
 
+Gradle Kotlin DSL
+
 ```kotlin
 # v1
 tasks.named("execFlank", JavaExec::class.java).configure {
