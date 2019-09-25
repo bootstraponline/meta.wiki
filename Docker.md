@@ -41,6 +41,10 @@ docker rm -v $(docker ps -a -q)
 **Remove tag**
 - `docker rmi image_tag`
 
+**Bash entrypoint**
+- `docker build . -t tmp`
+- `docker run --entrypoint=/bin/bash -it tmp:latest`
+
 **Grant docker user root**
 
 Used only for debugging.
