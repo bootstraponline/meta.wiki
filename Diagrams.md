@@ -1,3 +1,4 @@
-- [Coggle](https://coggle.it/) - mind maps
-- [Lucid Chart](https://www.lucidchart.com) - flow charts
-- [Mind Meister](https://www.mindmeister.com) - great org chart template
+- [Coggle](https://coggle.it/) - Mind maps
+- [Lucid Chart](https://www.lucidchart.com) - Flow charts
+- [Mind Meister](https://www.mindmeister.com) - Great org chart template
+- [Visual Paradigm](https://www.visual-paradigm.com) - Pyramid chart
