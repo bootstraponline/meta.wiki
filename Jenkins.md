@@ -4,9 +4,12 @@
 
 ---
 
-brew install jenkins-lts
-brew services start jenkins-lts
-brew services restart jenkins-lts
-brew upgrade jenkins-lts
+`brew install jenkins-lts`
 
-http://localhost:8080
+`brew services start jenkins-lts`
+
+`brew services restart jenkins-lts`
+
+`brew upgrade jenkins-lts`
+
+`http://localhost:8080`
