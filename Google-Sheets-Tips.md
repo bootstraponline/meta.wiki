@@ -1,3 +1,6 @@
+Filter not empty:
+- `=FILTER(A:B, B:B <> "")`
+
 Count number of non-blank values:
 
 - `=COUNTA(B:B)`
